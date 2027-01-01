@@ -425,18 +425,6 @@
    "last_success_at": "2027-01-01T15:05:00+09:00"
   },
   {
-   "id": "toj-2026-aisan",
-   "url": "https://www.toj.co.jp/2026/art",
-   "title": "ツアー・オブ・ジャパン2026 チーム紹介(愛三工業レーシングチーム)",
-   "summary": "大会公式のチーム紹介。UCIコンチネンタルチームと記載。支援制度の記載はない。",
-   "access": "ok",
-   "official": false,
-   "published_at": null,
-   "fetched_at": "2027-01-01T15:05:00+09:00",
-   "last_attempt_at": "2027-01-01T15:05:00+09:00",
-   "last_success_at": "2027-01-01T15:05:00+09:00"
-  },
-  {
    "id": "igname-note-page",
    "url": "https://note.com/wise_turtle9684",
    "title": "Inside Igname(イナーメ信濃山形の公式note)",
@@ -447,6 +435,18 @@
    "fetched_at": "2027-01-01T15:20:00+09:00",
    "last_attempt_at": "2027-01-01T15:20:00+09:00",
    "last_success_at": "2027-01-01T15:20:00+09:00"
+  },
+  {
+   "id": "aisan-racing-page",
+   "url": "https://www.aisan-ind.co.jp/sports/racing/index.html",
+   "title": "愛三工業レーシングチーム(愛三工業の公式サイト)",
+   "summary": "サポーターズクラブの会員を募集中。入会費、年会費は無料。申し込みは問い合わせフォームから。年度の記載なし。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T15:24:00+09:00",
+   "last_attempt_at": "2027-01-01T15:24:00+09:00",
+   "last_success_at": "2027-01-01T15:24:00+09:00"
   }
  ]
 }

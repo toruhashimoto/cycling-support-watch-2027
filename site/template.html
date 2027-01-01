@@ -313,7 +313,7 @@ const ACCESS = {ok: "取得できた", partial: "一部だけ取得", failed: "�
 const EV = Object.fromEntries(D.evidence.map(e => [e.id, e]));
 const pill = s => `<span class="pill" data-s="${esc(s)}">${esc(STATUS[s] || s)}</span>`;
 const paid = p => p.plans.filter(x => typeof x.jpy === "number" && x.jpy > 0).map(x => x.jpy);
-const range = p => { const v = paid(p); if (!v.length) return ""; const a = Math.min(...v), b = Math.max(...v); return a === b ? yen(a) : `${a.toLocaleString("ja-JP")}〜${b.toLocaleString("ja-JP")}円`; };
+const range = p => { const v = paid(p); if (!v.length) return p.plans.length && p.plans.every(x => x.jpy === 0) ? "無料" : ""; const a = Math.min(...v), b = Math.max(...v); return a === b ? yen(a) : `${a.toLocaleString("ja-JP")}〜${b.toLocaleString("ja-JP")}円`; };
 const mainProg = t => { const ps = t.programs.filter(p => !SOFT.has(p.type)); return (ps.length ? ps : t.programs).find(p => p.status === t.status) || t.programs[0]; };
 
 // ---- 制度1件の表示 ----

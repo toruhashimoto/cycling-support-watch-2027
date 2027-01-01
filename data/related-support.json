@@ -42,32 +42,40 @@
   {
    "beneficiary": "team",
    "individual_eligible": "unknown",
-   "plans": [],
-   "physical_rewards": "unknown",
+   "plans": [
+    {
+     "name": "入会費・年会費",
+     "jpy": 0,
+     "unit": "年額",
+     "note": "無料"
+    }
+   ],
+   "physical_rewards": "included",
    "fund_use": null,
-   "official_url": null,
-   "url_label": null,
+   "official_url": "https://www.aisan-ind.co.jp/sports/racing/index.html",
+   "url_label": "公式のチームページを開く",
    "deadline": null,
    "extra_fee": null,
    "progress": null,
    "first_seen_at": "2027-01-01",
-   "id": "aisan-racing-none",
+   "id": "aisan-supporters",
    "category": "domestic_team",
    "name": "愛三工業レーシングチーム",
    "org": "愛三工業レーシングチーム(UCIコンチネンタルチーム)",
-   "type": "other",
-   "title": "個人向けの支援制度",
-   "status": "unknown",
-   "verification": "needs_review",
+   "type": "fanclub",
+   "title": "サポーターズクラブ(ファンクラブ)",
+   "status": "open_undated",
+   "verification": "verified_primary",
    "season": null,
    "notes": [
-    "公式サイトを今回は読み取れなかった。ファンクラブなどの制度があるかは未確認。",
-    "読めるまで申し込み先は案内しない。"
+    "会員を募集中で、入会費と年会費は無料と書かれている(2027年1月1日に確認)。年度と締切は書かれていない。",
+    "特典は入会時の応援グッズと、会員限定の情報。",
+    "申し込みは会社の問い合わせフォームで「サポクラ入会申し込み」を選ぶ。"
    ],
    "evidence_ids": [
-    "toj-2026-aisan"
+    "aisan-racing-page"
    ],
-   "last_verified_at": null
+   "last_verified_at": "2027-01-01"
   },
   {
    "id": "rta-cf-2027-spring",
