@@ -1,0 +1,12 @@
+{
+  "site_title": "自転車ロードレース 支援ガイド 2027",
+  "timezone": "Asia/Tokyo",
+  "season": 2027,
+  "season_opener": "2027-02-20",
+  "daily_start": "2027-01-01",
+  "daily_end": "2027-12-31",
+  "paid_api_enabled": false,
+  "budget_jpy": 0,
+  "fetch": {"timeout_sec": 20, "max_bytes": 2000000, "delay_sec": 2, "user_agent": "support-watch-bot/1.0 (static site updater)"},
+  "issues_url": null
+}

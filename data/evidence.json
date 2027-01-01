@@ -1,0 +1,355 @@
+{
+ "schema_version": 1,
+ "items": [
+  {
+   "id": "jbcf-list",
+   "url": "https://jbcfroad.jp/21926",
+   "title": "JBCF 2027年Jプロツアー参加チーム発表",
+   "summary": "21チームで開催。参加チーム一覧PDFで21チームの名称と順番を確認。開幕は第5回鹿屋・肝付ロードレース、志布志クリテリウムは2027年2月20〜21日の予定。",
+   "access": "ok",
+   "official": true,
+   "published_at": "2026-12-22",
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "victoire-supporter-page",
+   "url": "https://victoirehiroshima.com/supporter/",
+   "title": "ヴィクトワール広島 サポーター",
+   "summary": "2027年の会員区分と年会費、特典表、決済手数料500円、1月5日までの先行入会を確認。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "blitzen-fanclub-page",
+   "url": "https://www.blitzen.co.jp/fanclub/",
+   "title": "宇都宮ブリッツェン ファンクラブ",
+   "summary": "2027シーズンの4区分、年会費、特典、締切日を確認。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "kinan-top",
+   "url": "https://kinan.racing/",
+   "title": "KINAN Racing Team 公式サイト",
+   "summary": "トップページにファンクラブ、後援会、寄付の案内は見当たらない。公式SNSのリンクを確認。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "shimano-top",
+   "url": "https://www.shimano.com/jp/shimano_racing/",
+   "title": "シマノレーシング 公式ページ",
+   "summary": "ファンクラブ、寄付などの案内は見当たらない。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "mammoth-page",
+   "url": "https://cycleclub.jp/pages/mammoth",
+   "title": "群馬マンモスレーシング 公式ページ",
+   "summary": "取得に失敗(サイト側のエラー)。内容は未確認。",
+   "access": "failed",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "yowapeda-top",
+   "url": "https://yowapedact.com/",
+   "title": "弱虫ペダル サイクリングチーム 公式サイト",
+   "summary": "個人向けの支援制度の案内は見当たらない。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "cw-rta-2027",
+   "url": "https://www.cyclowired.jp/news/node/393962",
+   "title": "シクロワイアード RTA 2027年新体制の発表",
+   "summary": "2026年11月17日の発表会の記事。弱虫ペダルサイクリングチームが2027年もパートナーとして参加すると記載。",
+   "access": "ok",
+   "official": false,
+   "published_at": "2026-11-19",
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "vcfukuoka-fanclub-page",
+   "url": "https://vc-fukuoka.com/fanclub/",
+   "title": "VC FUKUOKA ファンクラブ",
+   "summary": "2027年の会員期間と特典(イベント割引)を確認。料金はこのページに記載なし。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "vcfukuoka-form",
+   "url": "https://docs.google.com/forms/d/1vv9OSZ1xbH39xtTuJbdDlUj3HwlBs2Kgr1BwVU75Veg/viewform",
+   "title": "2027年 VC FUKUOKA ファンクラブ入会 お申込みフォーム",
+   "summary": "公式ページからリンクされたフォーム。ライト5,000円、プレミアム20,000円(税込)、銀行振込を確認。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "cyclers-top",
+   "url": "https://www.teamcyclers-bicycle.com/",
+   "title": "Team Cyclers 公式サイト",
+   "summary": "個人向けの支援制度の案内は見当たらない。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "enshare-sc",
+   "url": "https://enshare.jp/supporters-club",
+   "title": "eNShare サポーターズクラブ",
+   "summary": "商品の購入を通して活動を応援する仕組みと記載。金額、年度の記載なし。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "enshare-hassaku",
+   "url": "https://enshare.jp/archives/7255",
+   "title": "eNShareFarmの紅八朔発売開始です",
+   "summary": "紅八朔の発売告知。購入がチームの運営支援になると記載。",
+   "access": "ok",
+   "official": true,
+   "published_at": "2026-01-22",
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "cielbleu-aoto-page",
+   "url": "https://cielbleu-kanoya.com/個人サポーター/",
+   "title": "シエルブルー鹿屋 個人サポーター",
+   "summary": "3区分の金額と特典を確認。年度の記載なし。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "cielbleu-sponsor-page",
+   "url": "https://cielbleu-kanoya.com/スポンサー募集のご案内/",
+   "title": "シエルブルー鹿屋 スポンサー募集のご案内",
+   "summary": "個人も対象と明記。金額、返礼、年度は記載なし。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "inagi-top",
+   "url": "https://inagifiets.wixsite.com/fietsgroen",
+   "title": "稲城FIETSクラスアクト 公式サイト",
+   "summary": "メールマガジン登録フォームを確認。会費の記載なし。有料支援の案内は見当たらない。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "levante-sc",
+   "url": "https://www.levantefuji.jp/supporter-club/",
+   "title": "レバンテフジ静岡 サポータークラブ",
+   "summary": "案内ページはあるが本文は画像のみ。内容は未確認。",
+   "access": "partial",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "levante-sponsor-page",
+   "url": "https://www.levantefuji.jp/sponsor/",
+   "title": "レバンテフジ静岡 スポンサー",
+   "summary": "本文は画像のみ。問い合わせページへのリンクを確認。",
+   "access": "partial",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "avenir-top",
+   "url": "https://avenir-cycling.jp/",
+   "title": "アヴニールサイクリング山梨 公式サイト",
+   "summary": "個人向けの支援制度の案内は見当たらない。公式SNSのリンクを確認。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "velolien-shop",
+   "url": "https://velolien.official.ec/categories/7238972",
+   "title": "ヴェロリアン 公式ショップ ヴェロサポ会員",
+   "summary": "カテゴリに該当する商品なしと表示。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "velolien-news921",
+   "url": "https://www.velolien.co.jp/news/921",
+   "title": "「2027地域支援WEBパートナー」募集のお知らせ",
+   "summary": "改称とパートナー募集を確認。対象、金額は記載なし。",
+   "access": "ok",
+   "official": true,
+   "published_at": "2026-10-15",
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "igname-teams",
+   "url": "https://www.igname.net/teams",
+   "title": "イナーメ信濃山形 チーム紹介",
+   "summary": "個人向けの支援制度の案内は見当たらない。note、Instagram、LINEのリンクを確認。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "nts-top",
+   "url": "https://next-cycling.com/",
+   "title": "NEXT TEST SET 公式サイト",
+   "summary": "ページの概要のみ取得。本文は未取得。",
+   "access": "partial",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "ksu-club",
+   "url": "https://www.kyoto-su.ac.jp/bokin/bokin_club/",
+   "title": "京都産業大学 KSUクラブ応援募金",
+   "summary": "クラブを指定した寄付、使途、申込方法を確認。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "ksu-list",
+   "url": "https://www.kyoto-su.ac.jp/about/bokin/bokin_clublist.html",
+   "title": "支援できるクラブの一覧",
+   "summary": "一覧に自転車競技部があることを確認。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "sparkle-club",
+   "url": "https://sparkle-oita.jp/club/",
+   "title": "Sparkle Oita サポーターズクラブ",
+   "summary": "2026年シーズンの3区分と特典を確認。2027年度の記載なし。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "irc-note-notice",
+   "url": "https://note.com/sunbrave/n/n09a5ee908554",
+   "title": "【重要なお知らせ】2027年からのチーム名変更とメンバーシップ終了のお知らせ",
+   "summary": "題名と無料部分の冒頭を確認。終了日は無料部分からは不明。",
+   "access": "ok",
+   "official": true,
+   "published_at": "2026-12-28",
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "funq-enbarr",
+   "url": "https://www.funq.jp/bicycle-club/article/1107497/",
+   "title": "FUNQ エンバー東京の参戦を伝える記事",
+   "summary": "運営会社と立ち上げた人物を確認。公式サイト、SNS、支援募集の記載なし。",
+   "access": "ok",
+   "official": false,
+   "published_at": "2026-12-23",
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "rta-cf-2027",
+   "url": "https://camp-fire.jp/projects/1004800/view",
+   "title": "CAMPFIRE RTA 2027年春の募集ページ",
+   "summary": "期間、目標500万円、支援総額91万円(39人)、返礼の内容、使途を確認。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "easo-terms",
+   "url": "https://www.easo.jp/terms",
+   "title": "エキップアサダ後援会 規約",
+   "summary": "年会費5,000円、寄付のみの支援、使途を確認。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "easo-process",
+   "url": "https://www.easo.jp/registration-process",
+   "title": "入会／寄付金受付手続きのご案内",
+   "summary": "手続きと、寄付のみの場合はグッズなしの記載を確認。フォームは2024年度。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "rta-support",
+   "url": "https://www.rta-cycling.jp/support",
+   "title": "RTA ご支援方法",
+   "summary": "個人サポーターの窓口としてエキップアサダ後援会を案内。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "jcf-donation-page",
+   "url": "https://jcf.or.jp/donation/",
+   "title": "JCF 寄附のお願い",
+   "summary": "寄附の種類、1口の金額、使途、申込方法を確認。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "rta-cf-2026s",
+   "url": "https://camp-fire.jp/projects/947597/view",
+   "title": "CAMPFIRE RTA 2026年夏",
+   "summary": "支援総額5,415,500円、目標700万円、297人、終了を確認。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  },
+  {
+   "id": "rta-cf-2026sp",
+   "url": "https://camp-fire.jp/projects/909378/view",
+   "title": "CAMPFIRE RTA 2026年春",
+   "summary": "支援総額5,179,500円、目標500万円、260人、終了を確認。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T13:45:00+09:00"
+  }
+ ]
+}

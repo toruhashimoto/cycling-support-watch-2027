@@ -1,0 +1,229 @@
+{
+ "schema_version": 1,
+ "items": [
+  {
+   "id": "rta-cf-2027-spring",
+   "category": "young_abroad",
+   "name": "RTA 2027年春 欧州遠征のクラウドファンディング",
+   "org": "ロード・トゥ・ラヴニール(エキップアサダ／RTAプロジェクト)",
+   "type": "crowdfunding",
+   "title": "若き日本選手達とツール・ド・フランスを目指し、春に本場欧州で世界に挑みたい!",
+   "status": "open_2027",
+   "verification": "verified_primary",
+   "beneficiary": "third_party_project",
+   "season": 2027,
+   "individual_eligible": "yes",
+   "plans": [
+    {
+     "name": "最低の支援額",
+     "jpy": 5000,
+     "unit": "単発",
+     "note": null
+    },
+    {
+     "name": "御礼はがきが付く区分",
+     "jpy": 50000,
+     "unit": "単発",
+     "note": "以上"
+    },
+    {
+     "name": "オンライン報告会",
+     "jpy": 150000,
+     "unit": "単発",
+     "note": "以上"
+    },
+    {
+     "name": "訪問報告会",
+     "jpy": 300000,
+     "unit": "単発",
+     "note": null
+    }
+   ],
+   "physical_rewards": "optional",
+   "fund_use": "春の欧州遠征の人件費、交通費(レンタカー、燃料)、宿泊費。目標を超えた分はプロジェクトの運営費。",
+   "official_url": "https://camp-fire.jp/projects/1004800/view",
+   "url_label": "CAMPFIREの募集ページを開く",
+   "notes": [
+    "募集期間は2026年12月25日から2027年1月31日。",
+    "5万円未満の区分の返礼は総合報告書(PDF)とメールニュースで、物品はない。5万円以上でフランスからの御礼はがきが届く。",
+    "返礼なしの区分はない。",
+    "Jプロツアーのチームへの支援ではなく、若手選手の欧州遠征への支援。"
+   ],
+   "deadline": "2027-01-31",
+   "evidence_ids": [
+    "rta-cf-2027"
+   ],
+   "extra_fee": null,
+   "progress": {
+    "raised": 910000,
+    "goal": 5000000,
+    "backers": 39,
+    "as_of": "2027-01-01",
+    "method": "All-in方式(目標に届かなくても実施)"
+   },
+   "first_seen_at": "2027-01-01",
+   "last_verified_at": "2027-01-01"
+  },
+  {
+   "id": "easo",
+   "category": "young_abroad",
+   "name": "エキップアサダ後援会(EASO)",
+   "org": "エキップアサダ後援会",
+   "type": "donation",
+   "title": "後援会の会員、または寄付のみ",
+   "status": "listed_undated",
+   "verification": "needs_review",
+   "beneficiary": "third_party_project",
+   "season": null,
+   "individual_eligible": "yes",
+   "plans": [
+    {
+     "name": "年会費",
+     "jpy": 5000,
+     "unit": "年額",
+     "note": null
+    },
+    {
+     "name": "寄付のみ",
+     "jpy": null,
+     "unit": "任意",
+     "note": "金額の記載なし"
+    }
+   ],
+   "physical_rewards": "optional",
+   "fund_use": "規約では、エキップアサダの活動費と後援会の運営費。",
+   "official_url": "https://www.easo.jp/registration-process",
+   "url_label": "後援会の手続き案内を開く",
+   "notes": [
+    "RTAの公式サイトは、個人の支援窓口としてこの後援会を案内している。",
+    "入会すると会員証とグッズ1点が届く。寄付のみの場合はグッズの発送はないと記載。",
+    "申込フォームは2024年度のもので、お知らせは2025年5月が最新。いまも受け付けているかは未確認。"
+   ],
+   "deadline": null,
+   "evidence_ids": [
+    "easo-terms",
+    "easo-process",
+    "rta-support"
+   ],
+   "extra_fee": null,
+   "progress": null,
+   "first_seen_at": "2027-01-01",
+   "last_verified_at": null
+  },
+  {
+   "id": "jcf-donation",
+   "category": "federation",
+   "name": "JCF(日本自転車競技連盟)への寄附",
+   "org": "公益財団法人 日本自転車競技連盟",
+   "type": "donation",
+   "title": "通常寄附金と特別寄附金",
+   "status": "open_undated",
+   "verification": "verified_primary",
+   "beneficiary": "governing_body",
+   "season": null,
+   "individual_eligible": "yes",
+   "plans": [
+    {
+     "name": "個人 1口",
+     "jpy": 10000,
+     "unit": "一口",
+     "note": null
+    },
+    {
+     "name": "法人 1口",
+     "jpy": 100000,
+     "unit": "一口",
+     "note": null
+    }
+   ],
+   "physical_rewards": "unknown",
+   "fund_use": "通常寄附金は使途を特定しない(50%以上を公益目的事業に使用)。特別寄附金は寄附者が使途に条件を付けられる。",
+   "official_url": "https://jcf.or.jp/donation/",
+   "url_label": "JCFの寄附案内を開く",
+   "notes": [
+    "申込は寄附金申込書(PDF、Word)で行う。",
+    "返礼品の記載はない。寄附者の名簿が年度ごとに公表される。",
+    "JCFは、個人の寄附が寄附金控除の対象になると説明している。詳しい条件はJCFの案内で確認する。",
+    "特定のチームや選手を指定できるかは未確認。チームへの直接の支援とは別のもの。"
+   ],
+   "deadline": null,
+   "evidence_ids": [
+    "jcf-donation-page"
+   ],
+   "extra_fee": null,
+   "progress": null,
+   "first_seen_at": "2027-01-01",
+   "last_verified_at": "2027-01-01"
+  },
+  {
+   "id": "rta-cf-2026-summer",
+   "category": "young_abroad",
+   "name": "RTA 2026年夏 欧州遠征のクラウドファンディング(終了)",
+   "org": "ロード・トゥ・ラヴニール",
+   "type": "crowdfunding",
+   "title": "2026年夏:欧州遠征し「ツール・ド・フランス」で戦える日本選手を輩出したい",
+   "status": "past",
+   "verification": "verified_primary",
+   "beneficiary": "third_party_project",
+   "season": 2026,
+   "individual_eligible": "unknown",
+   "plans": [],
+   "physical_rewards": "unknown",
+   "fund_use": null,
+   "official_url": "https://camp-fire.jp/projects/947597/view",
+   "url_label": "CAMPFIREの終了したページを開く",
+   "notes": [
+    "2026年5月24日から7月31日。終了済み。"
+   ],
+   "deadline": null,
+   "evidence_ids": [
+    "rta-cf-2026s"
+   ],
+   "extra_fee": null,
+   "progress": {
+    "raised": 5415500,
+    "goal": 7000000,
+    "backers": 297,
+    "as_of": "2026-07-31",
+    "method": "All-in方式"
+   },
+   "first_seen_at": "2027-01-01",
+   "last_verified_at": "2027-01-01"
+  },
+  {
+   "id": "rta-cf-2026-spring",
+   "category": "young_abroad",
+   "name": "RTA 2026年春 欧州遠征のクラウドファンディング(終了)",
+   "org": "ロード・トゥ・ラヴニール",
+   "type": "crowdfunding",
+   "title": "本場欧州に遠征し「ツール・ド・フランス」で戦える日本選手を輩出したい",
+   "status": "past",
+   "verification": "verified_primary",
+   "beneficiary": "third_party_project",
+   "season": 2026,
+   "individual_eligible": "unknown",
+   "plans": [],
+   "physical_rewards": "unknown",
+   "fund_use": null,
+   "official_url": "https://camp-fire.jp/projects/909378/view",
+   "url_label": "CAMPFIREの終了したページを開く",
+   "notes": [
+    "2025年12月19日から2026年1月31日。終了済み。"
+   ],
+   "deadline": null,
+   "evidence_ids": [
+    "rta-cf-2026sp"
+   ],
+   "extra_fee": null,
+   "progress": {
+    "raised": 5179500,
+    "goal": 5000000,
+    "backers": 260,
+    "as_of": "2026-01-31",
+    "method": "All-in方式"
+   },
+   "first_seen_at": "2027-01-01",
+   "last_verified_at": "2027-01-01"
+  }
+ ]
+}

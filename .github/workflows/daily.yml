@@ -1,0 +1,88 @@
+name: daily
+# 毎日の調査、検証、データの保存、サイトの公開を1回の実行で行う。
+on:
+  schedule:
+    - cron: "17 22 * * *"   # 07:17 JST。GitHubの都合で遅れたり抜けたりすることがある
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "保存も公開もしない"
+        type: boolean
+        default: false
+      team:
+        description: "1チームだけ調べるときのid(空なら全部)"
+        default: ""
+      force_after_cutoff:
+        description: "調査期間の外でも実行する"
+        type: boolean
+        default: false
+      reason:
+        description: "期間外に実行する理由"
+        default: ""
+  push:
+    branches: [main]
+    paths-ignore: ["data/runs/**", "data/state/**"]
+
+concurrency:
+  group: support-watch-production
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - name: テスト
+        run: |
+          python3 -m pip install --quiet pytest
+          python3 -m pytest -q tests
+      - name: 調査
+        if: github.event_name != 'push'
+        env:
+          TEAM: ${{ inputs.team }}
+          REASON: ${{ inputs.reason }}
+          DRY: ${{ inputs.dry_run }}
+          FORCE: ${{ inputs.force_after_cutoff }}
+        run: |
+          args=()
+          [ -n "$TEAM" ] && args+=(--team "$TEAM")
+          [ "$DRY" = "true" ] && args+=(--dry-run)
+          [ "$FORCE" = "true" ] && args+=(--force-after-cutoff --reason "$REASON")
+          cd scripts && python3 daily.py "${args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: サイトを作る
+        run: cd scripts && python3 build.py
+      - name: データを保存する
+        if: github.event_name != 'push' && inputs.dry_run != true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "data: $(TZ=Asia/Tokyo date +%F) の調査結果"
+          git push
+      - uses: actions/configure-pages@v5
+        if: inputs.dry_run != true
+      - uses: actions/upload-pages-artifact@v4
+        if: inputs.dry_run != true
+        with:
+          path: dist
+  deploy:
+    needs: update
+    if: inputs.dry_run != true
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
