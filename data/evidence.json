@@ -62,11 +62,11 @@
    "id": "mammoth-page",
    "url": "https://cycleclub.jp/pages/mammoth",
    "title": "群馬マンモスレーシング 公式ページ",
-   "summary": "取得に失敗(サイト側のエラー)。内容は未確認。",
-   "access": "failed",
+   "summary": "本文を読めた。問い合わせ欄に、協賛の申し込みは運営母体へ問い合わせるよう記載。金額と対象の記載なし。",
+   "access": "ok",
    "official": true,
    "published_at": null,
-   "fetched_at": "2027-01-01T13:45:00+09:00",
+   "fetched_at": "2027-01-01T14:31:00+09:00",
    "last_attempt_at": "2027-01-01T14:11:17+09:00",
    "last_success_at": "2027-01-01T14:11:17+09:00"
   },
@@ -192,22 +192,23 @@
    "id": "levante-sc",
    "url": "https://www.levantefuji.jp/supporter-club/",
    "title": "レバンテフジ静岡 サポータークラブ",
-   "summary": "案内ページはあるが本文は画像のみ。内容は未確認。",
-   "access": "partial",
+   "summary": "画像の告知を目で読んだ。2027年シーズンへの切り替えで更新準備中。区分と金額の記載なし。",
+   "access": "ok",
    "official": true,
    "published_at": null,
-   "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00"
+   "fetched_at": "2027-01-01T14:31:00+09:00",
+   "last_attempt_at": "2027-01-01T14:11:17+09:00",
+   "last_success_at": "2027-01-01T14:31:00+09:00"
   },
   {
    "id": "levante-sponsor-page",
    "url": "https://www.levantefuji.jp/sponsor/",
    "title": "レバンテフジ静岡 スポンサー",
-   "summary": "本文は画像のみ。問い合わせページへのリンクを確認。",
-   "access": "partial",
+   "summary": "画像の告知を目で読んだ。2027年シーズンへの切り替えで更新準備中。",
+   "access": "ok",
    "official": true,
    "published_at": null,
-   "fetched_at": "2027-01-01T13:45:00+09:00",
+   "fetched_at": "2027-01-01T14:31:00+09:00",
    "last_attempt_at": "2027-01-01T14:11:17+09:00",
    "last_success_at": "2027-01-01T14:11:17+09:00"
   },
@@ -239,11 +240,11 @@
    "id": "velolien-news921",
    "url": "https://www.velolien.co.jp/news/921",
    "title": "「2027地域支援WEBパートナー」募集のお知らせ",
-   "summary": "改称とパートナー募集を確認。対象、金額は記載なし。",
+   "summary": "改称とパートナー募集を確認。チラシ画像に年5万、10万、15万円(税別)、対象はパートナー企業と記載。",
    "access": "ok",
    "official": true,
    "published_at": "2026-10-15",
-   "fetched_at": "2027-01-01T13:45:00+09:00",
+   "fetched_at": "2027-01-01T14:31:00+09:00",
    "last_attempt_at": "2027-01-01T14:11:17+09:00",
    "last_success_at": "2027-01-01T14:11:17+09:00"
   },
@@ -411,6 +412,18 @@
    "fetched_at": "2027-01-01T13:45:00+09:00",
    "last_attempt_at": "2027-01-01T14:11:17+09:00",
    "last_success_at": "2027-01-01T14:11:17+09:00"
+  },
+  {
+   "id": "velolien-shop-top",
+   "url": "https://velolien.official.ec",
+   "title": "ヴェロリアン愛媛 公式ショップ",
+   "summary": "ショップの説明に、ヴェロサポは応援のための制度で、選手活動費、遠征費、機材費、地域イベント運営に使うと記載。会員の商品は見当たらない。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T14:31:00+09:00",
+   "last_attempt_at": "2027-01-01T14:31:00+09:00",
+   "last_success_at": "2027-01-01T14:31:00+09:00"
   }
  ]
 }

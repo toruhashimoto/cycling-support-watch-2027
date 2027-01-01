@@ -247,25 +247,25 @@
    ],
    "official_website": "https://cycleclub.jp/pages/mammoth",
    "region": "群馬",
-   "summary": "公式ページを今回は読み取れなかった。協賛の問い合わせ受付があるという引継ぎ情報は未確認のまま。",
+   "summary": "公式ページに、協賛の申し込みは運営母体のCC.jpへ問い合わせるよう書かれている。個人が対象か、金額は書かれていない。",
    "programs": [
     {
      "id": "mammoth-sponsorship",
      "type": "sponsorship",
-     "title": "協賛の問い合わせ(引継ぎ情報)",
+     "title": "協賛の問い合わせ",
      "status": "inquiry_only",
-     "verification": "handoff_unverified",
+     "verification": "verified_primary",
      "beneficiary": "team",
      "season": null,
      "individual_eligible": "unknown",
      "plans": [],
      "physical_rewards": "unknown",
      "fund_use": null,
-     "official_url": null,
-     "url_label": null,
+     "official_url": "https://cycleclub.jp/pages/mammoth",
+     "url_label": "公式のチームページを開く",
      "notes": [
-      "引継ぎ情報では、運営母体のCC.jpが協賛の問い合わせを受け付けているとされる。今回は公式ページの取得に失敗し、確認できていない。",
-      "個人が対象か、金額、物品の有無は不明。"
+      "公式ページの問い合わせ欄に、加入希望、協賛、取材の申し込みは運営母体のCC.jpへ問い合わせるよう書かれている(2027年1月1日に確認)。",
+      "個人が対象か、金額、物品の有無は書かれていない。ファンクラブや寄付の案内はない。"
      ],
      "deadline": null,
      "evidence_ids": [
@@ -274,7 +274,7 @@
      "extra_fee": null,
      "progress": null,
      "first_seen_at": "2027-01-01",
-     "last_verified_at": null
+     "last_verified_at": "2027-01-01"
     }
    ],
    "sns": [],
@@ -616,16 +616,16 @@
    ],
    "official_website": "https://www.levantefuji.jp/",
    "region": "静岡",
-   "summary": "サポータークラブとスポンサーのページがある。どちらも中身が画像で、金額や条件をまだ読み取れていない。",
+   "summary": "サポータークラブとパートナーのページは、どちらも「2027年シーズンへの切り替えに伴い更新準備中」の告知だけになっている。募集はまだ始まっていない。",
    "programs": [
     {
      "id": "levante-supporter",
      "type": "fanclub",
      "title": "サポータークラブ",
-     "status": "listed_undated",
-     "verification": "needs_review",
+     "status": "upcoming",
+     "verification": "verified_primary",
      "beneficiary": "team",
-     "season": null,
+     "season": 2027,
      "individual_eligible": "unknown",
      "plans": [],
      "physical_rewards": "unknown",
@@ -633,8 +633,8 @@
      "official_url": "https://www.levantefuji.jp/supporter-club/",
      "url_label": "公式のサポータークラブ案内を開く",
      "notes": [
-      "ページの本文は画像で、区分、金額、年度を文字として読み取れなかった。",
-      "画像は2026年12月に更新されている。2027年向けの可能性があるが未確認。"
+      "ページの中身は画像1枚で、「サポータークラブは、2027年シーズンへの切り替えに伴い、ただいま更新準備中です」と書かれている(2027年1月1日に確認)。",
+      "2027年の区分、金額、募集開始日はまだ書かれていない。"
      ],
      "deadline": null,
      "evidence_ids": [
@@ -643,16 +643,16 @@
      "extra_fee": null,
      "progress": null,
      "first_seen_at": "2027-01-01",
-     "last_verified_at": null
+     "last_verified_at": "2027-01-01"
     },
     {
      "id": "levante-sponsor",
      "type": "sponsorship",
-     "title": "スポンサー募集",
-     "status": "inquiry_only",
-     "verification": "needs_review",
+     "title": "パートナー(スポンサー)",
+     "status": "upcoming",
+     "verification": "verified_primary",
      "beneficiary": "team",
-     "season": null,
+     "season": 2027,
      "individual_eligible": "unknown",
      "plans": [],
      "physical_rewards": "unknown",
@@ -660,7 +660,8 @@
      "official_url": "https://www.levantefuji.jp/sponsor/",
      "url_label": "公式のスポンサー案内を開く",
      "notes": [
-      "個人が対象かは文字として確認できなかった。引継ぎ情報では法人と個人を募集とされる。"
+      "ページの中身は画像1枚で、「パートナー情報は、2027年シーズンへの切り替えに伴い、ただいま更新準備中です」と書かれている(2027年1月1日に確認)。",
+      "個人が対象か、金額は書かれていない。"
      ],
      "deadline": null,
      "evidence_ids": [
@@ -669,7 +670,7 @@
      "extra_fee": null,
      "progress": null,
      "first_seen_at": "2027-01-01",
-     "last_verified_at": null
+     "last_verified_at": "2027-01-01"
     }
    ],
    "sns": [],
@@ -727,7 +728,7 @@
    ],
    "official_website": "https://www.velolien.co.jp/",
    "region": "愛媛",
-   "summary": "会員制度「ヴェロサポ」の販売ページは今は商品がない。2027年は「地域支援WEBパートナー」を募集しているが、個人が対象かは未確認。",
+   "summary": "会員制度「ヴェロサポ」は公式ショップで募集すると書かれているが、今は会員の商品がない。2027年の「地域支援WEBパートナー」は年5万円からで、企業向けの募集。",
    "programs": [
     {
      "id": "velolien-velosapo",
@@ -740,7 +741,7 @@
      "individual_eligible": "unknown",
      "plans": [],
      "physical_rewards": "unknown",
-     "fund_use": null,
+     "fund_use": "選手活動費、遠征費、機材費、地域イベントの運営(公式ショップの説明)",
      "official_url": "https://velolien.official.ec/categories/7238972",
      "url_label": "公式ショップの会員カテゴリを開く",
      "notes": [
@@ -749,7 +750,8 @@
      ],
      "deadline": null,
      "evidence_ids": [
-      "velolien-shop"
+      "velolien-shop",
+      "velolien-shop-top"
      ],
      "extra_fee": null,
      "progress": null,
@@ -765,14 +767,34 @@
      "beneficiary": "team",
      "season": 2027,
      "individual_eligible": "unknown",
-     "plans": [],
+     "plans": [
+      {
+       "name": "5万円パートナー",
+       "jpy": 50000,
+       "unit": "年額",
+       "note": "税別"
+      },
+      {
+       "name": "10万円パートナー",
+       "jpy": 100000,
+       "unit": "年額",
+       "note": "税別"
+      },
+      {
+       "name": "15万円パートナー",
+       "jpy": 150000,
+       "unit": "年額",
+       "note": "税別"
+      }
+     ],
      "physical_rewards": "unknown",
      "fund_use": null,
      "official_url": "https://www.velolien.co.jp/news/921",
      "url_label": "公式のお知らせを開く",
      "notes": [
-      "2026年10月15日のお知らせ。2027年から「ヴェロリアン愛媛」に改称し、県内各地の活動を支えるパートナーを募集すると記載。",
-      "個人が対象か、金額、使途は記載なし。"
+      "2026年10月15日のお知らせ。チラシの画像に、年5万円、10万円、15万円(いずれも税別)の3区分が書かれている。",
+      "チラシは「パートナー企業様を募集」としており、企業向けの募集。個人が申し込めるかは書かれていない。",
+      "見返りはサイトへの掲載、SNSでの紹介、公式画像の提供、選手の訪問(区分による)。"
      ],
      "deadline": null,
      "evidence_ids": [
