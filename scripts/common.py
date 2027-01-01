@@ -17,7 +17,7 @@ ELIGIBLE = {"yes", "no", "unknown"}
 PHYSICAL = {"none_explicit", "digital_only", "optional", "included", "unknown"}
 UNITS = {"年額", "月額", "一口", "単発", "任意", "不明"}
 ACCESS = {"ok", "partial", "failed", "pending"}
-CATEGORIES = {"young_abroad", "federation", "crowdfunding", "other"}
+CATEGORIES = {"domestic_team", "young_abroad", "federation", "crowdfunding", "other"}
 
 # 表示の優先順位。チームの代表状態は、いちばん上にある制度の状態で決める。
 STATUS_ORDER = ["open_2027", "open_undated", "upcoming", "listed_undated", "inquiry_only",

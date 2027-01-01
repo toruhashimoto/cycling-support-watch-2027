@@ -74,7 +74,10 @@
      "extra_fee": "年会費とは別に決済手数料500円",
      "progress": null,
      "first_seen_at": "2027-01-01",
-     "last_verified_at": "2027-01-01"
+     "last_verified_at": "2027-01-01",
+     "deadline_label": "先行入会の締切",
+     "deadline_final": false,
+     "deadline_note": "先行入会の期限です。通常の募集の締切は書かれていません。"
     }
    ],
    "sns": [],
@@ -143,7 +146,10 @@
      "extra_fee": null,
      "progress": null,
      "first_seen_at": "2027-01-01",
-     "last_verified_at": "2027-01-01"
+     "last_verified_at": "2027-01-01",
+     "deadline_label": "第1締切",
+     "deadline_final": false,
+     "deadline_note": "特典グッズを全種類受け取れる期限です。入会の最終締切は5月7日(RED会員は7月30日)。"
     }
    ],
    "sns": [],
@@ -305,7 +311,7 @@
      "url_label": null,
      "notes": [
       "公式トップにあるスポンサーは企業のみ。",
-      "RTAのクラウドファンディングはチームへの支援ではない。「チーム以外の支援」を参照。"
+      "RTAのクラウドファンディングはチームへの支援ではない。「Jプロツアー以外の支援」を参照。"
      ],
      "deadline": null,
      "evidence_ids": [
@@ -930,7 +936,7 @@
    ],
    "official_website": "https://japanhpc.com/",
    "region": "静岡",
-   "summary": "チームへ直接支援する制度は未確認。関係の深いJCF(日本自転車競技連盟)への寄付は、チームへの支援とは別に「チーム以外の支援」に載せている。",
+   "summary": "チームへ直接支援する制度は未確認。関係の深いJCF(日本自転車競技連盟)への寄付は、チームへの支援とは別に「Jプロツアー以外の支援」に載せている。",
    "programs": [
     {
      "id": "hpcjc-none",

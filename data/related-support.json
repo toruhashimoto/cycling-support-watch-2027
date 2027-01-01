@@ -2,6 +2,74 @@
  "schema_version": 1,
  "items": [
   {
+   "beneficiary": "team",
+   "individual_eligible": "yes",
+   "plans": [
+    {
+     "name": "年会費",
+     "jpy": 6000,
+     "unit": "年額",
+     "note": "2026年度の金額"
+    }
+   ],
+   "physical_rewards": "included",
+   "fund_use": null,
+   "official_url": "https://team-ukyo.jp/member/",
+   "url_label": "公式の会員案内を開く",
+   "deadline": null,
+   "extra_fee": null,
+   "progress": null,
+   "first_seen_at": "2027-01-01",
+   "id": "team-ukyo-member",
+   "category": "domestic_team",
+   "name": "TEAM UKYO",
+   "org": "TEAM UKYO(UCIコンチネンタルチーム)",
+   "type": "fanclub",
+   "title": "TEAM UKYO MEMBER",
+   "status": "past",
+   "verification": "verified_primary",
+   "season": 2026,
+   "notes": [
+    "公式ページの案内は2026年度のもの(2027年1月1日に確認)。2027年度の案内はまだ確認できていない。",
+    "特典は会員証、ポロシャツ、グッズの割引、メールマガジン、会員限定サイト、イベントの優先参加など。",
+    "申し込みは公式の登録フォームから。支払方法は登録後にメールで案内されると記載。お金の使い道は書かれていない。"
+   ],
+   "evidence_ids": [
+    "team-ukyo-member-page"
+   ],
+   "last_verified_at": "2027-01-01"
+  },
+  {
+   "beneficiary": "team",
+   "individual_eligible": "unknown",
+   "plans": [],
+   "physical_rewards": "unknown",
+   "fund_use": null,
+   "official_url": null,
+   "url_label": null,
+   "deadline": null,
+   "extra_fee": null,
+   "progress": null,
+   "first_seen_at": "2027-01-01",
+   "id": "aisan-racing-none",
+   "category": "domestic_team",
+   "name": "愛三工業レーシングチーム",
+   "org": "愛三工業レーシングチーム(UCIコンチネンタルチーム)",
+   "type": "other",
+   "title": "個人向けの支援制度",
+   "status": "unknown",
+   "verification": "needs_review",
+   "season": null,
+   "notes": [
+    "公式サイトを今回は読み取れなかった。ファンクラブなどの制度があるかは未確認。",
+    "読めるまで申し込み先は案内しない。"
+   ],
+   "evidence_ids": [
+    "toj-2026-aisan"
+   ],
+   "last_verified_at": null
+  },
+  {
    "id": "rta-cf-2027-spring",
    "category": "young_abroad",
    "name": "RTA 2027年春 欧州遠征のクラウドファンディング",
@@ -62,7 +130,10 @@
     "method": "All-in方式(目標に届かなくても実施)"
    },
    "first_seen_at": "2027-01-01",
-   "last_verified_at": "2027-01-01"
+   "last_verified_at": "2027-01-01",
+   "deadline_label": "募集終了",
+   "deadline_final": true,
+   "deadline_note": null
   },
   {
    "id": "easo",

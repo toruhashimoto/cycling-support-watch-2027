@@ -105,8 +105,9 @@ def validate(root=None):
         seen.add(r["id"])
         if r.get("category") not in c.CATEGORIES:
             errs.append(f"related/{r['id']}: category が不正")
-        if r.get("beneficiary") == "team":
-            errs.append(f"related/{r['id']}: チームへの直接支援は teams.json に入れる")
+        # Jプロツアーの21チームへの支援は teams.json に入れる。それ以外の国内チームだけ、ここに置ける。
+        if (r.get("beneficiary") == "team") != (r.get("category") == "domestic_team"):
+            errs.append(f"related/{r['id']}: 受け手がチームなのは category が domestic_team のときだけ(21チームは teams.json)")
         check_program(r, "related", ev_ids, errs)
     return errs
 

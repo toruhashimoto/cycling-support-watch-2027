@@ -104,6 +104,7 @@ h2::before{content:"";align-self:center;width:12px;height:1.1em;background:var(-
 .due.word{font-family:var(--display);font-size:30px;line-height:1.2;font-weight:900}
 .nowcard .when{font-size:13px;color:#c5cad0}
 .nowcard .prices{color:var(--on-asphalt);margin-top:6px}
+.dnote{font-size:12.5px;line-height:1.5;color:#e3e3e1;border-left:3px solid var(--paint);padding-left:8px;margin-top:2px}
 .nowcard .go{margin-top:auto;padding-top:12px;font-weight:700;font-size:14px;color:var(--paint-text)}
 .nowcard:hover .go{text-decoration:underline}
 /* フラムルージュ: 締切まで7日以内の合図 */
@@ -135,11 +136,9 @@ h2::before{content:"";align-self:center;width:12px;height:1.1em;background:var(-
 .cp h3{font-size:16px;font-weight:900;margin-top:14px;padding-left:12px;border-left:4px solid var(--c,var(--off))}
 .cp p.note{padding-left:16px;margin-top:2px;min-height:3.2em}
 .bibs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;padding-left:12px}
-.bib{position:relative;width:78px;min-height:78px;background:var(--surface);border:2px solid var(--c,var(--line));text-decoration:none;color:var(--ink);display:flex;flex-direction:column;align-items:center;padding:6px 4px 5px;gap:1px}
-.bib::before,.bib::after{content:"";position:absolute;top:4px;width:4px;height:4px;border-radius:50%;background:var(--line)}
-.bib::before{left:4px}.bib::after{right:4px}
+.bib{position:relative;flex:1 1 118px;max-width:100%;min-height:52px;background:var(--surface);border:2px solid var(--c,var(--line));border-left-width:6px;text-decoration:none;color:var(--ink);display:flex;align-items:center;padding:8px 10px}
 .bib b{font-family:var(--num);font-weight:900;font-size:36px;line-height:.95}
-.bib span{font-size:10.5px;line-height:1.25;text-align:center;font-weight:700;overflow-wrap:anywhere}
+.bib span{font-size:14px;line-height:1.3;font-weight:900;overflow-wrap:anywhere}
 .bib:hover{background:var(--paint);color:var(--paint-ink);border-color:var(--asphalt)}
 .cp[data-k="open"]{--c:var(--open)} .cp[data-k="open"] .bib{background:var(--open-bg)}
 .cp[data-k="found"]{--c:var(--warn)} .cp[data-k="found"] .bib{background:var(--warn-bg)}
@@ -191,7 +190,7 @@ h2::before{content:"";align-self:center;width:12px;height:1.1em;background:var(-
 table{width:100%;border-collapse:collapse;margin-top:16px;background:var(--surface);border-top:4px solid var(--ink)}
 th,td{text-align:left;vertical-align:top;padding:14px 14px;border-bottom:1px solid var(--line);font-size:14.5px}
 th{font-size:12.5px;color:var(--muted);font-weight:700;background:var(--surface-2);white-space:nowrap;letter-spacing:.04em}
-td.no{font-family:var(--num);font-size:40px;font-weight:900;line-height:.95;width:1%;border-left:6px solid var(--c,var(--off))}
+td.no{width:1px;padding:0;border-left:6px solid var(--c,var(--off))}
 tr[data-k="open"]{--c:var(--open)} tr[data-k="found"]{--c:var(--warn)} tr[data-k="stop"]{--c:var(--off)}
 td .name{font-weight:900;font-size:17px;text-decoration:none;color:var(--ink)}
 td .name:hover{color:var(--link);text-decoration:underline}
@@ -262,7 +261,7 @@ footer{background:var(--asphalt);color:#b6bcc4;padding:26px 0 44px;font-size:13p
   table{background:none;border:0}
   tr{background:var(--surface);border-left:6px solid var(--c,var(--off));padding:12px 14px;margin-bottom:12px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px}
   td{border:0;padding:0}
-  td.no{grid-row:span 2;font-size:52px;width:auto;border-left:0}
+  td.no{display:none}
   td[data-l]{grid-column:1 / -1}
   td[data-l]::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted);font-weight:700}
   .due{font-size:64px}
@@ -277,7 +276,7 @@ footer{background:var(--asphalt);color:#b6bcc4;padding:26px 0 44px;font-size:13p
     <span class="unofficial">非公式・お金は扱いません</span>
     <nav aria-label="ページ">
       <a href="#top">全体</a>
-      <a href="#beyond">チーム以外の支援</a>
+      <a href="#beyond">Jプロツアー以外の支援</a>
       <a href="#no-goods">グッズ不要派</a>
       <a href="#changes">新着</a>
       <a href="#coverage">調査状況</a>
@@ -327,7 +326,7 @@ function programCard(p, opt = {}) {
     <p style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px"><span class="tag">${esc(TYPE[p.type])}</span><span class="tag">${esc(PHYS[p.physical_rewards])}</span><span class="tag${p.verification === "verified_primary" ? "" : " warn"}">${esc(VERIF[p.verification])}</span>${p.individual_eligible === "yes" ? '<span class="tag">個人が申し込める</span>' : p.individual_eligible === "unknown" ? '<span class="tag warn">個人が対象かは不明</span>' : ""}</p>
     ${plans}${pr}
     <dl class="facts">
-      ${p.deadline ? `<dt>直近の締切</dt><dd>${esc(jdate(p.deadline))}</dd>` : ""}
+      ${p.deadline ? `<dt>${esc(p.deadline_label || "直近の締切")}</dt><dd>${esc(jdate(p.deadline))}${p.deadline_final ? "(過ぎると申し込めません)" : ""}${p.deadline_note ? "。" + esc(p.deadline_note) : ""}</dd>` : ""}
       ${p.extra_fee ? `<dt>手数料</dt><dd>${esc(p.extra_fee)}</dd>` : ""}
       ${p.fund_use ? `<dt>お金の使い道</dt><dd>${esc(p.fund_use)}</dd>` : ""}
       <dt>確認した日</dt><dd>${p.last_verified_at ? esc(jdate(p.last_verified_at)) : "まだ確認できていない"}</dd>
@@ -356,14 +355,15 @@ function viewTop() {
     const left = p.deadline ? daysTo(p.deadline) : null, last = left !== null && left >= 0 && left <= 7;
     const pct = p.progress ? Math.round(p.progress.raised / p.progress.goal * 100) : 0;
     const pr = p.progress ? `<div class="bar" role="img" aria-label="目標の${pct}%"><i style="width:${Math.min(100, pct)}%"></i></div><p class="when">${esc(yen(p.progress.raised))} ／ 目標 ${esc(yen(p.progress.goal))}(${pct}%、${esc(jdate(p.progress.as_of))}時点)</p>` : "";
-    const due = p.deadline ? (left >= 0 ? `<p class="due">${left}<small>日で締切</small></p><p class="when">${esc(jdate(p.deadline))}が直近の締切</p>` : `<p class="due word">締切を過ぎた</p><p class="when">${esc(jdate(p.deadline))}</p>`)
+    const dl = p.deadline_label || "締切";
+    const due = p.deadline ? (left >= 0 ? `<p class="due">${left}<small>日で${esc(dl)}</small></p><p class="when">${esc(jdate(p.deadline))}${p.deadline_final ? "。過ぎると申し込めません" : ""}</p>${p.deadline_note ? `<p class="dnote">${esc(p.deadline_note)}</p>` : ""}` : `<p class="due word">締切を過ぎた</p><p class="when">${esc(jdate(p.deadline))}</p>`)
       : `<p class="due word">${p.status === "open_undated" ? "いつでも" : "締切の記載なし"}</p><p class="when">${p.status === "open_undated" ? "通年で受付" : "2027年の募集"}</p>`;
-    return `<a class="nowcard${last ? " last" : ""}" href="${esc(href)}">${last ? '<i class="flamme" aria-hidden="true"></i><p class="soon">締切まぢか</p>' : ""}<p class="kind">${esc(TYPE[p.type])}・${esc(PHYS[p.physical_rewards])}</p><h3>${esc(who)}</h3>
+    return `<a class="nowcard${last ? " last" : ""}" href="${esc(href)}">${last ? `<i class="flamme" aria-hidden="true"></i><p class="soon">${esc(p.deadline_label || "締切")}まぢか</p>` : ""}<p class="kind">${esc(TYPE[p.type])}・${esc(PHYS[p.physical_rewards])}</p><h3>${esc(who)}</h3>
       ${due}${range(p) ? `<p class="prices">${esc(range(p))}</p>` : `<p class="when">金額は自分で決める</p>`}${pr}<p class="go">くわしく見る →</p></a>`;
   }).join("");
   const route = GROUPS.map((g, i) => { const ts = D.teams.filter(t => g.s.includes(t.status));
     return `<div class="cp" data-k="${g.k}"><div class="post"><b>${ts.length}</b><span>${i === 3 ? "FINISH" : "CHECK " + i}<br>${esc(g.n)}</span></div><h3>${esc(g.t)}</h3><p class="note">${esc(g.d)}</p>
-      <div class="bibs">${ts.map(t => `<a class="bib" href="#team-${esc(t.id)}" title="${esc(t.name)}:${esc(STATUS[t.status])}"><b>${t.no}</b><span>${esc(t.name)}</span></a>`).join("")}</div></div>`; }).join("");
+      <div class="bibs">${ts.map(t => `<a class="bib" href="#team-${esc(t.id)}" title="${esc(t.name)}:${esc(STATUS[t.status])}"><span>${esc(t.name)}</span></a>`).join("")}</div></div>`; }).join("");
   const band = (ph.bands || []).length ? `<section class="photoband" aria-label="レースの写真">${ph.bands.map(x => `<figure><img src="assets/${esc(x.file)}" alt="${esc(x.alt || "")}" loading="lazy"><figcaption>${esc(x.caption || "")}</figcaption></figure>`).join("")}</section>` : "";
   return `
   <section class="hero${ph.hero ? " has-photo" : ""}">
@@ -381,7 +381,7 @@ function viewTop() {
   <section class="nowband" id="now"><h2>いま申し込めるもの <small>${open.length}件。締切の近い順</small></h2><div class="now">${nowCards}</div></section>
   <section><h2>21チーム、調査の現在地 <small>左がスタート、右がフィニッシュ。合計${s.team_count}チーム</small></h2>
     <div class="route">${route}</div>
-    <p class="note" style="margin-top:18px">これはチームの順位ではなく、このサイトの調査がどこまで進んだかの図です。数字は公式一覧の順番です。札を押すとチームの詳細が開きます。</p></section>
+    <p class="note" style="margin-top:18px">これはチームの順位ではなく、このサイトの調査がどこまで進んだかの図です。札を押すとチームの詳細が開きます。</p></section>
   <section class="priceband"><h2>いくらから支えられるか <small>金額が公表されている制度</small></h2>${priceChart()}</section>
   ${band}
   <section id="teams"><h2>チーム一覧</h2>
@@ -447,9 +447,9 @@ function drawList() {
   const q = Q.trim().toLowerCase();
   const rows = D.teams.filter(tests[F]).filter(t => !q || [t.name, t.region, ...t.aliases].join(" ").toLowerCase().includes(q)).sort(sorts[S]);
   if (!rows.length) { el.innerHTML = `<p class="empty">当てはまるチームがありません。絞り込みを「すべて」に戻してください。</p>`; return; }
-  el.innerHTML = `<table><thead><tr><th>No.</th><th>チーム</th><th>状態</th><th>金額</th><th>物品</th><th>公式の窓口</th></tr></thead><tbody>${rows.map(t => {
+  el.innerHTML = `<table><thead><tr><th aria-hidden="true"></th><th>チーム</th><th>状態</th><th>金額</th><th>物品</th><th>公式の窓口</th></tr></thead><tbody>${rows.map(t => {
     const p = mainProg(t), pr = t.programs.map(range).filter(Boolean)[0];
-    return `<tr data-k="${t.status === "ended" ? "stop" : groupOf(t.status).k}"><td class="no">${t.no}</td>
+    return `<tr data-k="${t.status === "ended" ? "stop" : groupOf(t.status).k}"><td class="no" aria-hidden="true"></td>
       <td><a class="name" href="#team-${esc(t.id)}">${esc(t.name)}</a><div class="note">${esc(t.region)}</div><div style="font-size:13.5px;margin-top:4px;max-width:30em">${esc(t.summary)}</div></td>
       <td data-l="状態"><div class="stack">${(t.programs.some(x => x.type !== "other") ? [...new Set(t.programs.filter(x => x.type !== "other").map(x => x.status))] : [t.status]).map(pill).join("")}</div></td>
       <td data-l="金額">${pr ? `<span class="prices">${esc(pr)}</span>` : `<span class="note">公表なし</span>`}</td>
@@ -464,7 +464,7 @@ function viewTeam(id) {
   const run = D.run && D.run.owners[t.id];
   const ch = D.changes.filter(c => c.team === t.id);
   return `<section class="subhero"><p><a href="#top">← 全体に戻る</a></p>
-    <div class="teamhead"><span class="bigno" aria-label="公式一覧の${t.no}番">${t.no}</span>
+    <div class="teamhead">
       <div><p class="eyebrow">${esc(t.region)}${t.aliases.length ? "・別の呼び名: " + esc(t.aliases.join("、")) : ""}</p><h1 class="lead">${esc(t.name)}</h1><p style="margin-top:6px">${pill(t.status)}</p></div></div>
     <p class="sub">${esc(t.summary)}</p>
     <p style="margin-top:12px;display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14.5px">${t.official_website ? ext(t.official_website, "公式サイト") : "公式サイトは未確認"}${t.sns.map(u => ext(u, new URL(u).hostname.replace("www.", ""))).join("")}</p></section>
@@ -476,11 +476,11 @@ function viewTeam(id) {
 
 // ---- チーム以外の支援 ----
 function viewBeyond() {
-  const cat = {young_abroad: "海外に挑む若手を支える", federation: "競技全体を支える", crowdfunding: "そのほかのクラウドファンディング", other: "そのほか"};
+  const cat = {domestic_team: "Jプロツアー以外の国内チームを支える", young_abroad: "海外に挑む若手を支える", federation: "競技全体を支える", crowdfunding: "そのほかのクラウドファンディング", other: "そのほか"};
   const groups = Object.keys(cat).map(k => [k, D.related.filter(r => r.category === k)]).filter(([, v]) => v.length);
   const ksu = D.teams.find(t => t.id === "kyoto-sangyo-univ");
-  return `<section class="subhero tight"><p class="eyebrow">21チームの数には入れていません</p><h1 class="lead">チーム以外の支援</h1>
-    <p class="sub">若手の欧州遠征、競技連盟への寄付など、特定のJプロツアーチームに直接届くわけではない支援です。チームへの支援と混ぜないよう、別のページにしています。</p></section>
+  return `<section class="subhero tight"><p class="eyebrow">21チームの数には入れていません</p><h1 class="lead">Jプロツアー以外の支援</h1>
+    <p class="sub">Jプロツアー2027の21チームに入っていない国内チーム、若手の欧州遠征、競技連盟への寄付などです。21チームへの支援と混ぜないよう、別のページにしています。</p></section>
     ${groups.map(([k, v]) => `<section><h2>${cat[k]} <small>${v.length}件</small></h2>${v.sort((a, b) => c.indexOf(a.status) - c.indexOf(b.status)).map(r => programCard(r, {title: r.name})).join("")}</section>`).join("")}
     <section><h2>大学の部を支える</h2><div class="card"><h3>京都産業大学 自転車競技部 ${pill(ksu.status)}</h3><p style="margin-top:8px">${esc(ksu.summary)}</p><p style="margin-top:12px"><a class="btn in" href="#team-${esc(ksu.id)}">くわしく見る</a></p></div></section>
     <section><h2>まだ確かめていない手掛かり <small>${D.candidates.length}件</small></h2>
@@ -517,12 +517,12 @@ function viewCoverage() {
   const row = t => { const ev = acc(t.id); const auto = r && r.owners[t.id];
     const st = auto && auto.result !== "not_attempted" ? auto.result : ev.length === 0 ? "none" : ev.every(e => e.access === "ok") ? "ok" : ev.some(e => e.access === "ok") ? "partial" : ev.some(e => e.access === "partial") ? "partial" : "failed";
     const lab = {ok: "公式ページを取得できた", partial: "一部だけ取得できた", failed: "取得に失敗", none: "公式の情報源が未登録", not_configured: "公式の情報源が未登録"}[st];
-    return `<tr><td class="no">${t.no}</td><td><a class="name" href="#team-${esc(t.id)}">${esc(t.name)}</a></td><td data-l="公式ウェブ"><span class="dot ${st === "none" || st === "not_configured" ? "" : st}"></span>${lab}<div class="note">${ev.length}ページ</div></td><td data-l="SNS"><span class="dot"></span>未取得</td><td data-l="クラウドファンディングの検索"><span class="dot"></span>自動では未実施</td></tr>`; };
+    return `<tr><td class="no" aria-hidden="true"></td><td><a class="name" href="#team-${esc(t.id)}">${esc(t.name)}</a></td><td data-l="公式ウェブ"><span class="dot ${st === "none" || st === "not_configured" ? "" : st}"></span>${lab}<div class="note">${ev.length}ページ</div></td><td data-l="SNS"><span class="dot"></span>未取得</td><td data-l="クラウドファンディングの検索"><span class="dot"></span>自動では未実施</td></tr>`; };
   return `<section class="subhero tight"><h1 class="lead">調査状況</h1>
     <p class="sub">${r ? `最後の自動調査は${esc(jdate(r.date_jst))}。21チーム中、成功${r.success_count}、一部${r.partial_count}、失敗${r.failed_count}、情報源なし${r.not_configured_count}。` : `自動の調査はまだ始まっていません。下の表は${esc(jdate(D.settings.daily_start))}の初回調査(人の目で確認)の結果です。`}</p>
     </section><section>
     ${D.missing_days.length && r ? `<div class="card"><h3>調査が抜けた日 <span class="num">${D.missing_days.length}</span>日</h3><p class="note">${D.missing_days.slice(-14).map(jdate).map(esc).join("、")}</p></div>` : ""}
-    <table><thead><tr><th>No.</th><th>チーム</th><th>公式ウェブ</th><th>SNS</th><th>クラウドファンディングの検索</th></tr></thead><tbody>${D.teams.map(row).join("")}</tbody></table>
+    <table><thead><tr><th aria-hidden="true"></th><th>チーム</th><th>公式ウェブ</th><th>SNS</th><th>クラウドファンディングの検索</th></tr></thead><tbody>${D.teams.map(row).join("")}</tbody></table>
     <div class="card"><h3>調べられていない範囲</h3><ul class="notes"><li>X、Instagram、FacebookなどSNSの投稿は、自動でも初回調査でも体系的には調べていません。SNSだけで告知された募集は載っていない可能性があります。</li><li>画像だけで書かれた案内(レバンテフジ静岡など)は文字として読めていません。</li><li>自動の調査は、登録済みの公式ページが変わったかどうかを見るだけです。新しいページを探す検索はしていません。</li><li>取得に失敗したページは「未確認」のままにして、募集終了とは見なしません。</li></ul></div></section>`;
 }
 

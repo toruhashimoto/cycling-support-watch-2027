@@ -411,6 +411,30 @@
    "fetched_at": "2027-01-01T13:45:00+09:00",
    "last_attempt_at": "2027-01-01T14:11:17+09:00",
    "last_success_at": "2027-01-01T14:11:17+09:00"
+  },
+  {
+   "id": "team-ukyo-member-page",
+   "url": "https://team-ukyo.jp/member/",
+   "title": "TEAM UKYO MEMBER 募集",
+   "summary": "2026年度の会員募集。年会費6,000円、特典、申込方法を確認。2027年度の記載なし。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T15:05:00+09:00",
+   "last_attempt_at": "2027-01-01T15:05:00+09:00",
+   "last_success_at": "2027-01-01T15:05:00+09:00"
+  },
+  {
+   "id": "toj-2026-aisan",
+   "url": "https://www.toj.co.jp/2026/art",
+   "title": "ツアー・オブ・ジャパン2026 チーム紹介(愛三工業レーシングチーム)",
+   "summary": "大会公式のチーム紹介。UCIコンチネンタルチームと記載。支援制度の記載はない。",
+   "access": "ok",
+   "official": false,
+   "published_at": null,
+   "fetched_at": "2027-01-01T15:05:00+09:00",
+   "last_attempt_at": "2027-01-01T15:05:00+09:00",
+   "last_success_at": "2027-01-01T15:05:00+09:00"
   }
  ]
 }
