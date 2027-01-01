@@ -245,3 +245,12 @@ def test_dry_run_writes_nothing(data):
 def test_no_bank_account_in_public_data():
     blob = "".join((ROOT / "data" / f).read_text(encoding="utf-8") for f in ("teams.json", "related-support.json", "evidence.json"))
     assert "2322381" not in blob and "普通" not in blob
+
+
+def test_related_team_recipient_only_for_other_domestic_teams(data):
+    """受け手がチームの関連支援は、21チーム以外の国内チームの区分にだけ置ける。"""
+    def f(d):
+        x = next(r for r in d["items"] if r["category"] != "domestic_team")
+        x["beneficiary"] = "team"
+    edit(data, "related-support.json", f)
+    assert any("domestic_team" in e for e in validate.validate(data))

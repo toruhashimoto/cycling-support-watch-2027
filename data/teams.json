@@ -1,1142 +1,1407 @@
 {
- "schema_version": 1,
- "season": 2027,
- "teams": [
-  {
-   "no": 1,
-   "id": "victoire-hiroshima",
-   "name": "ヴィクトワール広島",
-   "aliases": [],
-   "official_website": "https://victoirehiroshima.com/",
-   "region": "広島",
-   "summary": "2027年度のサポーター会員を募集中。6区分あり、有料区分には会員限定Tシャツが付く。",
-   "programs": [
+  "schema_version": 1,
+  "season": 2027,
+  "teams": [
     {
-     "id": "victoire-supporter",
-     "type": "fanclub",
-     "title": "2027年度 サポーター会員",
-     "status": "open_2027",
-     "verification": "verified_primary",
-     "beneficiary": "team",
-     "season": 2027,
-     "individual_eligible": "yes",
-     "plans": [
-      {
-       "name": "プレミアム",
-       "jpy": 100000,
-       "unit": "年額",
-       "note": null
-      },
-      {
-       "name": "ゴールド",
-       "jpy": 50000,
-       "unit": "年額",
-       "note": null
-      },
-      {
-       "name": "オレンジ",
-       "jpy": 10000,
-       "unit": "年額",
-       "note": null
-      },
-      {
-       "name": "ブロンズ",
-       "jpy": 3000,
-       "unit": "年額",
-       "note": null
-      },
-      {
-       "name": "ジュニア",
-       "jpy": 2000,
-       "unit": "年額",
-       "note": null
-      },
-      {
-       "name": "無料",
-       "jpy": 0,
-       "unit": "年額",
-       "note": null
-      }
-     ],
-     "physical_rewards": "included",
-     "fund_use": null,
-     "official_url": "https://victoirehiroshima.com/supporter/",
-     "url_label": "公式のサポーター案内を開く",
-     "notes": [
-      "2027年1月5日まで先行入会を受付中と記載。通常募集の締切は記載なし。",
-      "有料区分はすべて会員限定Tシャツ付き。上位区分はタオル、サイン色紙など。メルマガ、動画配信、限定フォトギャラリーも有料区分の特典。",
-      "物品を辞退できるかは記載なし。"
-     ],
-     "deadline": "2027-01-05",
-     "evidence_ids": [
-      "victoire-supporter-page"
-     ],
-     "extra_fee": "年会費とは別に決済手数料500円",
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": "2027-01-01"
-    }
-   ],
-   "sns": [],
-   "priority": "通常"
-  },
-  {
-   "no": 2,
-   "id": "utsunomiya-blitzen",
-   "name": "Astemo宇都宮ブリッツェン",
-   "aliases": [
-    "宇都宮ブリッツェン"
-   ],
-   "official_website": "https://www.blitzen.co.jp/",
-   "region": "栃木",
-   "summary": "2027シーズンのファンクラブを募集中。4区分で、どの区分にも記念品が付く。",
-   "programs": [
-    {
-     "id": "blitzen-fanclub",
-     "type": "fanclub",
-     "title": "2027シーズン ファンクラブ",
-     "status": "open_2027",
-     "verification": "verified_primary",
-     "beneficiary": "team",
-     "season": 2027,
-     "individual_eligible": "yes",
-     "plans": [
-      {
-       "name": "BLACK",
-       "jpy": 100000,
-       "unit": "年額",
-       "note": "先着10名"
-      },
-      {
-       "name": "PLATINUM",
-       "jpy": 50000,
-       "unit": "年額",
-       "note": null
-      },
-      {
-       "name": "GOLD",
-       "jpy": 25000,
-       "unit": "年額",
-       "note": null
-      },
-      {
-       "name": "RED",
-       "jpy": 6000,
-       "unit": "年額",
-       "note": null
-      }
-     ],
-     "physical_rewards": "included",
-     "fund_use": null,
-     "official_url": "https://www.blitzen.co.jp/fanclub/",
-     "url_label": "公式のファンクラブ案内を開く",
-     "notes": [
-      "2027年2月8日が第1締切。この日までの入会で特典グッズを全種類受け取れると記載。",
-      "BLACK、PLATINUM、GOLDの最終締切は2027年5月7日。REDは2027年7月30日。",
-      "無料のメール会員の案内もある。",
-      "物品を辞退できるかは記載なし。"
-     ],
-     "deadline": "2027-02-08",
-     "evidence_ids": [
-      "blitzen-fanclub-page"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": "2027-01-01"
-    }
-   ],
-   "sns": [],
-   "priority": "通常"
-  },
-  {
-   "no": 3,
-   "id": "kinan-racing",
-   "name": "キナンレーシングチーム",
-   "aliases": [
-    "KINAN Racing Team"
-   ],
-   "official_website": "https://kinan.racing/",
-   "region": "和歌山・三重ほか",
-   "summary": "公式サイトのトップに、個人が支援する制度の案内は見当たらなかった。",
-   "programs": [
-    {
-     "id": "kinan-none",
-     "type": "other",
-     "title": "個人向けの支援制度",
-     "status": "unknown",
-     "verification": "needs_review",
-     "beneficiary": "team",
-     "season": null,
-     "individual_eligible": "unknown",
-     "plans": [],
-     "physical_rewards": "unknown",
-     "fund_use": null,
-     "official_url": null,
-     "url_label": null,
-     "notes": [
-      "公式トップにあるのは企業パートナー一覧、オンラインショップ、アーカイブへのリンク。",
-      "見当たらないことは、制度がないことの証明ではない。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "kinan-top"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": null
-    }
-   ],
-   "sns": [
-    "https://twitter.com/KINANRacingTeam",
-    "https://www.instagram.com/kinanracingteam/",
-    "https://www.facebook.com/KINANRacingTeam/",
-    "https://www.youtube.com/c/KINANRacingTeam"
-   ],
-   "priority": "高"
-  },
-  {
-   "no": 4,
-   "id": "shimano-racing",
-   "name": "シマノレーシング",
-   "aliases": [],
-   "official_website": "https://www.shimano.com/jp/shimano_racing/",
-   "region": "大阪",
-   "summary": "公式ページに、個人が支援する制度の案内は見当たらなかった。",
-   "programs": [
-    {
-     "id": "shimano-none",
-     "type": "other",
-     "title": "個人向けの支援制度",
-     "status": "unknown",
-     "verification": "needs_review",
-     "beneficiary": "team",
-     "season": null,
-     "individual_eligible": "unknown",
-     "plans": [],
-     "physical_rewards": "unknown",
-     "fund_use": null,
-     "official_url": null,
-     "url_label": null,
-     "notes": [
-      "公式ページにあるのはチーム紹介、メンバー、スケジュール、サプライヤーの表示。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "shimano-top"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": null
-    }
-   ],
-   "sns": [
-    "https://www.instagram.com/shimano.racing/",
-    "https://www.youtube.com/channel/UCvPECVp_-UXEM2ELTAfP39w/videos"
-   ],
-   "priority": "高"
-  },
-  {
-   "no": 5,
-   "id": "gunma-mammoth",
-   "name": "群馬マンモスレーシング",
-   "aliases": [
-    "Mammoth Racing"
-   ],
-   "official_website": "https://cycleclub.jp/pages/mammoth",
-   "region": "群馬",
-   "summary": "公式ページに、協賛の申し込みは運営母体のCC.jpへ問い合わせるよう書かれている。個人が対象か、金額は書かれていない。",
-   "programs": [
-    {
-     "id": "mammoth-sponsorship",
-     "type": "sponsorship",
-     "title": "協賛の問い合わせ",
-     "status": "inquiry_only",
-     "verification": "verified_primary",
-     "beneficiary": "team",
-     "season": null,
-     "individual_eligible": "unknown",
-     "plans": [],
-     "physical_rewards": "unknown",
-     "fund_use": null,
-     "official_url": "https://cycleclub.jp/pages/mammoth",
-     "url_label": "公式のチームページを開く",
-     "notes": [
-      "公式ページの問い合わせ欄に、加入希望、協賛、取材の申し込みは運営母体のCC.jpへ問い合わせるよう書かれている(2027年1月1日に確認)。",
-      "個人が対象か、金額、物品の有無は書かれていない。ファンクラブや寄付の案内はない。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "mammoth-page"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": "2027-01-01"
-    }
-   ],
-   "sns": [],
-   "priority": "最優先"
-  },
-  {
-   "no": 6,
-   "id": "yowamushi-pedal",
-   "name": "弱虫ペダル サイクリングチーム",
-   "aliases": [],
-   "official_website": "https://yowapedact.com/",
-   "region": "東京ほか",
-   "summary": "チーム独自の個人向け支援制度は見当たらなかった。若手の欧州遠征を支えるRTAのパートナーとして2027年も参加すると報じられている。",
-   "programs": [
-    {
-     "id": "yowapeda-none",
-     "type": "other",
-     "title": "個人向けの支援制度",
-     "status": "unknown",
-     "verification": "needs_review",
-     "beneficiary": "team",
-     "season": null,
-     "individual_eligible": "unknown",
-     "plans": [],
-     "physical_rewards": "unknown",
-     "fund_use": null,
-     "official_url": null,
-     "url_label": null,
-     "notes": [
-      "公式トップにあるスポンサーは企業のみ。",
-      "RTAのクラウドファンディングはチームへの支援ではない。「チーム以外の支援」を参照。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "yowapeda-top",
-      "cw-rta-2027"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": null
-    }
-   ],
-   "sns": [
-    "https://www.facebook.com/yowapedaCX"
-   ],
-   "priority": "高"
-  },
-  {
-   "no": 7,
-   "id": "vc-fukuoka",
-   "name": "VC FUKUOKA",
-   "aliases": [
-    "VC福岡"
-   ],
-   "official_website": "https://vc-fukuoka.com/",
-   "region": "福岡",
-   "summary": "2027年のファンクラブを募集中。2区分で、特典はイベント参加費の割引が中心。",
-   "programs": [
-    {
-     "id": "vcfukuoka-fanclub",
-     "type": "fanclub",
-     "title": "2027年 ファンクラブ",
-     "status": "open_2027",
-     "verification": "verified_primary",
-     "beneficiary": "team",
-     "season": 2027,
-     "individual_eligible": "yes",
-     "plans": [
-      {
-       "name": "プレミアムプラン",
-       "jpy": 20000,
-       "unit": "年額",
-       "note": "税込"
-      },
-      {
-       "name": "ライトプラン",
-       "jpy": 5000,
-       "unit": "年額",
-       "note": "税込"
-      }
-     ],
-     "physical_rewards": "unknown",
-     "fund_use": null,
-     "official_url": "https://vc-fukuoka.com/fanclub/",
-     "url_label": "公式のファンクラブ案内を開く",
-     "notes": [
-      "会員期間は2027年1月1日から12月31日。",
-      "公式ページに載っている特典は、ヒルクライムチャレンジ各回500円割引、シーズンエンドパーティーとCYCLING DAYの参加費1,000円割引、会員限定の観戦イベント。物品の記載はない。",
-      "プレミアムだけの特典は記載がなく、物品が付かないとまでは言えない。",
-      "支払いは銀行振込で、申込後3日以内。振込先は公式の申込フォームで確認する。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "vcfukuoka-fanclub-page",
-      "vcfukuoka-form"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": "2027-01-01"
-    }
-   ],
-   "sns": [],
-   "priority": "通常"
-  },
-  {
-   "no": 8,
-   "id": "team-cyclers",
-   "name": "Team Cyclers",
-   "aliases": [
-    "Team Cyclers SNEL"
-   ],
-   "official_website": "https://www.teamcyclers-bicycle.com/",
-   "region": "東京",
-   "summary": "公式サイトのトップに、個人が支援する制度の案内は見当たらなかった。",
-   "programs": [
-    {
-     "id": "cyclers-none",
-     "type": "other",
-     "title": "個人向けの支援制度",
-     "status": "unknown",
-     "verification": "needs_review",
-     "beneficiary": "team",
-     "season": null,
-     "individual_eligible": "unknown",
-     "plans": [],
-     "physical_rewards": "unknown",
-     "fund_use": null,
-     "official_url": null,
-     "url_label": null,
-     "notes": [
-      "PARTNERSのページがあるが、中身は未確認。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "cyclers-top"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": null
-    }
-   ],
-   "sns": [
-    "https://www.instagram.com/teamcyclerssnel/"
-   ],
-   "priority": "高"
-  },
-  {
-   "no": 9,
-   "id": "enshare",
-   "name": "備後しまなみ eNShare",
-   "aliases": [
-    "eNShare"
-   ],
-   "official_website": "https://enshare.jp/",
-   "region": "広島",
-   "summary": "商品を買って応援する形のサポーターズクラブがある。2026年1月に紅八朔を販売した。2027年の販売は未確認。",
-   "programs": [
-    {
-     "id": "enshare-supporters",
-     "type": "purchase_support",
-     "title": "サポーターズクラブ(商品の購入で応援)",
-     "status": "past",
-     "verification": "verified_primary",
-     "beneficiary": "team",
-     "season": 2026,
-     "individual_eligible": "yes",
-     "plans": [],
-     "physical_rewards": "included",
-     "fund_use": "公式の説明では、購入がチームの運営支援と、しまなみ海道の景観と農業を守る活動の支えになる。",
-     "official_url": "https://enshare.jp/supporters-club",
-     "url_label": "公式のサポーターズクラブ案内を開く",
-     "notes": [
-      "第一弾として、eNShareファームの紅八朔とチームのサコッシュを販売すると記載。",
-      "2026年1月22日に紅八朔の発売を告知。価格と販売期間は記事に記載なし。",
-      "寄付ではなく商品の購入。寄付だけができるかは記載なし。",
-      "2027年の販売時期は未確認。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "enshare-sc",
-      "enshare-hassaku"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": "2027-01-01"
-    }
-   ],
-   "sns": [],
-   "priority": "高"
-  },
-  {
-   "no": 10,
-   "id": "cielbleu-kagoshima",
-   "name": "シエルブルー鹿屋かごしま",
-   "aliases": [
-    "シエルブルー鹿屋",
-    "CIEL BLEU KANOYA"
-   ],
-   "official_website": "https://cielbleu-kanoya.com/",
-   "region": "鹿児島",
-   "summary": "個人サポーター「青党」の案内が公開されている。年度の記載がなく、2027年度の受付かは未確認。個人スポンサーも募集している。",
-   "programs": [
-    {
-     "id": "cielbleu-aoto",
-     "type": "fanclub",
-     "title": "個人サポーター(青党)",
-     "status": "listed_undated",
-     "verification": "verified_primary",
-     "beneficiary": "team",
-     "season": null,
-     "individual_eligible": "yes",
-     "plans": [
-      {
-       "name": "プラチナ Black",
-       "jpy": 10000,
-       "unit": "不明",
-       "note": null
-      },
-      {
-       "name": "スペシャル Red",
-       "jpy": 5000,
-       "unit": "不明",
-       "note": null
-      },
-      {
-       "name": "スタンダード Blue",
-       "jpy": 3000,
-       "unit": "不明",
-       "note": null
-      }
-     ],
-     "physical_rewards": "unknown",
-     "fund_use": null,
-     "official_url": "https://cielbleu-kanoya.com/個人サポーター/",
-     "url_label": "公式の個人サポーター案内を開く",
-     "notes": [
-      "特典はグッズとイベント参加費の割引、オープンチャットへの参加。会員証は電子で、メールで届くと記載。",
-      "物品の配送があるかは記載なし。",
-      "ページに年度の記載がない。2027年度の受付かは公式で確認が必要。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "cielbleu-aoto-page"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": "2027-01-01"
+      "no": 1,
+      "id": "victoire-hiroshima",
+      "name": "ヴィクトワール広島",
+      "aliases": [],
+      "official_website": "https://victoirehiroshima.com/",
+      "region": "広島",
+      "summary": "2027年度のサポーター会員を募集中。6区分あり、有料区分には会員限定Tシャツが付く。",
+      "programs": [
+        {
+          "id": "victoire-supporter",
+          "type": "fanclub",
+          "title": "2027年度 サポーター会員",
+          "status": "open_2027",
+          "verification": "verified_primary",
+          "beneficiary": "team",
+          "season": 2027,
+          "individual_eligible": "yes",
+          "plans": [
+            {
+              "name": "プレミアム",
+              "jpy": 100000,
+              "unit": "年額",
+              "note": null
+            },
+            {
+              "name": "ゴールド",
+              "jpy": 50000,
+              "unit": "年額",
+              "note": null
+            },
+            {
+              "name": "オレンジ",
+              "jpy": 10000,
+              "unit": "年額",
+              "note": null
+            },
+            {
+              "name": "ブロンズ",
+              "jpy": 3000,
+              "unit": "年額",
+              "note": null
+            },
+            {
+              "name": "ジュニア",
+              "jpy": 2000,
+              "unit": "年額",
+              "note": null
+            },
+            {
+              "name": "無料",
+              "jpy": 0,
+              "unit": "年額",
+              "note": null
+            }
+          ],
+          "physical_rewards": "included",
+          "fund_use": null,
+          "official_url": "https://victoirehiroshima.com/supporter/",
+          "url_label": "公式のサポーター案内を開く",
+          "notes": [
+            "2027年1月5日まで先行入会を受付中と記載。通常募集の締切は記載なし。",
+            "有料区分はすべて会員限定Tシャツ付き。上位区分はタオル、サイン色紙など。メルマガ、動画配信、限定フォトギャラリーも有料区分の特典。",
+            "物品を辞退できるかは記載なし。"
+          ],
+          "deadline": "2027-01-05",
+          "evidence_ids": [
+            "victoire-supporter-page"
+          ],
+          "extra_fee": "年会費とは別に決済手数料500円",
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01",
+          "deadline_label": "先行入会の締切",
+          "deadline_final": false,
+          "deadline_note": "先行入会の期限です。通常の募集の締切は書かれていません。"
+        }
+      ],
+      "sns": [
+        "https://x.com/victoire_info",
+        "https://www.instagram.com/victoirehiroshima/",
+        "https://www.facebook.com/victoirehiroshima"
+      ],
+      "priority": "通常"
     },
     {
-     "id": "cielbleu-sponsor",
-     "type": "sponsorship",
-     "title": "スポンサー募集(個人も対象)",
-     "status": "inquiry_only",
-     "verification": "verified_primary",
-     "beneficiary": "team",
-     "season": null,
-     "individual_eligible": "yes",
-     "plans": [],
-     "physical_rewards": "unknown",
-     "fund_use": null,
-     "official_url": "https://cielbleu-kanoya.com/スポンサー募集のご案内/",
-     "url_label": "公式のスポンサー募集案内を開く",
-     "notes": [
-      "「企業から個人の方まで広くスポンサーを募集」と記載。金額と返礼は記載なし。問い合わせが必要。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "cielbleu-sponsor-page"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": "2027-01-01"
-    }
-   ],
-   "sns": [],
-   "priority": "最優先"
-  },
-  {
-   "no": 11,
-   "id": "inagi-fiets",
-   "name": "稲城FIETSクラスアクト",
-   "aliases": [],
-   "official_website": "https://inagifiets.wixsite.com/fietsgroen",
-   "region": "東京",
-   "summary": "有料の支援制度は見当たらなかった。メールマガジンに登録すると限定のレースレポートが届く。",
-   "programs": [
-    {
-     "id": "inagi-mail",
-     "type": "other",
-     "title": "メールマガジン登録",
-     "status": "open_undated",
-     "verification": "verified_primary",
-     "beneficiary": "team",
-     "season": null,
-     "individual_eligible": "yes",
-     "plans": [
-      {
-       "name": "登録",
-       "jpy": null,
-       "unit": "不明",
-       "note": "会費の記載なし"
-      }
-     ],
-     "physical_rewards": "unknown",
-     "fund_use": null,
-     "official_url": "https://inagifiets.wixsite.com/fietsgroen",
-     "url_label": "公式サイトを開く",
-     "notes": [
-      "金銭的な支援の制度ではない。",
-      "スポンサーのページがあるが、個人向けかどうかは未確認。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "inagi-top"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": "2027-01-01"
-    }
-   ],
-   "sns": [
-    "https://twitter.com/fiets_Inagi"
-   ],
-   "priority": "高"
-  },
-  {
-   "no": 12,
-   "id": "levante-fuji",
-   "name": "レバンテフジ静岡",
-   "aliases": [
-    "LEVANTE FUJI SHIZUOKA"
-   ],
-   "official_website": "https://www.levantefuji.jp/",
-   "region": "静岡",
-   "summary": "サポータークラブとパートナーのページは、どちらも「2027年シーズンへの切り替えに伴い更新準備中」の告知だけになっている。募集はまだ始まっていない。",
-   "programs": [
-    {
-     "id": "levante-supporter",
-     "type": "fanclub",
-     "title": "サポータークラブ",
-     "status": "upcoming",
-     "verification": "verified_primary",
-     "beneficiary": "team",
-     "season": 2027,
-     "individual_eligible": "unknown",
-     "plans": [],
-     "physical_rewards": "unknown",
-     "fund_use": null,
-     "official_url": "https://www.levantefuji.jp/supporter-club/",
-     "url_label": "公式のサポータークラブ案内を開く",
-     "notes": [
-      "ページの中身は画像1枚で、「サポータークラブは、2027年シーズンへの切り替えに伴い、ただいま更新準備中です」と書かれている(2027年1月1日に確認)。",
-      "2027年の区分、金額、募集開始日はまだ書かれていない。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "levante-sc"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": "2027-01-01"
+      "no": 2,
+      "id": "utsunomiya-blitzen",
+      "name": "Astemo宇都宮ブリッツェン",
+      "aliases": [
+        "宇都宮ブリッツェン"
+      ],
+      "official_website": "https://www.blitzen.co.jp/",
+      "region": "栃木",
+      "summary": "2027シーズンのファンクラブを募集中。4区分で、どの区分にも記念品が付く。",
+      "programs": [
+        {
+          "id": "blitzen-fanclub",
+          "type": "fanclub",
+          "title": "2027シーズン ファンクラブ",
+          "status": "open_2027",
+          "verification": "verified_primary",
+          "beneficiary": "team",
+          "season": 2027,
+          "individual_eligible": "yes",
+          "plans": [
+            {
+              "name": "BLACK",
+              "jpy": 100000,
+              "unit": "年額",
+              "note": "先着10名"
+            },
+            {
+              "name": "PLATINUM",
+              "jpy": 50000,
+              "unit": "年額",
+              "note": null
+            },
+            {
+              "name": "GOLD",
+              "jpy": 25000,
+              "unit": "年額",
+              "note": null
+            },
+            {
+              "name": "RED",
+              "jpy": 6000,
+              "unit": "年額",
+              "note": null
+            }
+          ],
+          "physical_rewards": "included",
+          "fund_use": null,
+          "official_url": "https://www.blitzen.co.jp/fanclub/",
+          "url_label": "公式のファンクラブ案内を開く",
+          "notes": [
+            "2027年2月8日が第1締切。この日までの入会で特典グッズを全種類受け取れると記載。",
+            "BLACK、PLATINUM、GOLDの最終締切は2027年5月7日。REDは2027年7月30日。",
+            "無料のメール会員の案内もある。",
+            "物品を辞退できるかは記載なし。"
+          ],
+          "deadline": "2027-02-08",
+          "evidence_ids": [
+            "blitzen-fanclub-page"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01",
+          "deadline_label": "第1締切",
+          "deadline_final": false,
+          "deadline_note": "特典グッズを全種類受け取れる期限です。入会の最終締切は5月7日(RED会員は7月30日)。"
+        },
+        {
+          "type": "follow",
+          "status": "open_undated",
+          "verification": "verified_primary",
+          "beneficiary": "team",
+          "season": null,
+          "individual_eligible": "yes",
+          "plans": [],
+          "physical_rewards": "none_explicit",
+          "fund_use": null,
+          "deadline": null,
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01",
+          "id": "blitzen-mail",
+          "title": "無料メール会員",
+          "official_url": "https://www.blitzen.co.jp/fanclub/",
+          "url_label": "公式のファンクラブ案内を開く",
+          "notes": [
+            "ファンクラブの案内ページに、無料メール会員の申し込みへの入口がある(2027年1月1日に確認)。",
+            "何が届くかは、このページには書かれていない。"
+          ],
+          "evidence_ids": [
+            "blitzen-fanclub-page"
+          ]
+        }
+      ],
+      "sns": [
+        "https://x.com/blitzen_PR",
+        "https://www.instagram.com/utsunomiya_blitzen_official/",
+        "https://www.facebook.com/blitzen.official"
+      ],
+      "priority": "通常"
     },
     {
-     "id": "levante-sponsor",
-     "type": "sponsorship",
-     "title": "パートナー(スポンサー)",
-     "status": "upcoming",
-     "verification": "verified_primary",
-     "beneficiary": "team",
-     "season": 2027,
-     "individual_eligible": "unknown",
-     "plans": [],
-     "physical_rewards": "unknown",
-     "fund_use": null,
-     "official_url": "https://www.levantefuji.jp/sponsor/",
-     "url_label": "公式のスポンサー案内を開く",
-     "notes": [
-      "ページの中身は画像1枚で、「パートナー情報は、2027年シーズンへの切り替えに伴い、ただいま更新準備中です」と書かれている(2027年1月1日に確認)。",
-      "個人が対象か、金額は書かれていない。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "levante-sponsor-page"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": "2027-01-01"
-    }
-   ],
-   "sns": [],
-   "priority": "高"
-  },
-  {
-   "no": 13,
-   "id": "avenir-yamanashi",
-   "name": "アヴニールサイクリング山梨",
-   "aliases": [],
-   "official_website": "https://avenir-cycling.jp/",
-   "region": "山梨",
-   "summary": "公式サイトのトップに、個人が支援する制度の案内は見当たらなかった。",
-   "programs": [
-    {
-     "id": "avenir-none",
-     "type": "other",
-     "title": "個人向けの支援制度",
-     "status": "unknown",
-     "verification": "needs_review",
-     "beneficiary": "team",
-     "season": null,
-     "individual_eligible": "unknown",
-     "plans": [],
-     "physical_rewards": "unknown",
-     "fund_use": null,
-     "official_url": null,
-     "url_label": null,
-     "notes": [
-      "引継ぎ情報に、過去のSNSで合宿への支援を呼びかけた形跡があるとされる。元の投稿は未確認で、日時も内容も断定しない。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "avenir-top"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": null
-    }
-   ],
-   "sns": [
-    "https://x.com/AvenirYY",
-    "https://www.facebook.com/AvenirYY",
-    "https://www.instagram.com/avenircyclingyamanashi"
-   ],
-   "priority": "最優先"
-  },
-  {
-   "no": 14,
-   "id": "velolien-ehime",
-   "name": "ヴェロリアン愛媛",
-   "aliases": [
-    "ヴェロリアン松山"
-   ],
-   "official_website": "https://www.velolien.co.jp/",
-   "region": "愛媛",
-   "summary": "会員制度「ヴェロサポ」は公式ショップで募集すると書かれているが、今は会員の商品がない。2027年の「地域支援WEBパートナー」は年5万円からで、企業向けの募集。",
-   "programs": [
-    {
-     "id": "velolien-velosapo",
-     "type": "fanclub",
-     "title": "ヴェロサポ会員",
-     "status": "ended",
-     "verification": "verified_primary",
-     "beneficiary": "team",
-     "season": null,
-     "individual_eligible": "unknown",
-     "plans": [],
-     "physical_rewards": "unknown",
-     "fund_use": "選手活動費、遠征費、機材費、地域イベントの運営(公式ショップの説明)",
-     "official_url": "https://velolien.official.ec/categories/7238972",
-     "url_label": "公式ショップの会員カテゴリを開く",
-     "notes": [
-      "公式ショップの「ヴェロサポ会員」カテゴリに商品がない(2027年1月1日時点)。",
-      "2027年度の募集があるかは未確認。商品がないことは、制度の終了を意味するとは限らない。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "velolien-shop",
-      "velolien-shop-top"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": "2027-01-01"
+      "no": 3,
+      "id": "kinan-racing",
+      "name": "キナンレーシングチーム",
+      "aliases": [
+        "KINAN Racing Team"
+      ],
+      "official_website": "https://kinan.racing/",
+      "region": "和歌山・三重ほか",
+      "summary": "公式サイトのトップに、個人が支援する制度の案内は見当たらなかった。",
+      "programs": [
+        {
+          "id": "kinan-none",
+          "type": "other",
+          "title": "個人向けの支援制度",
+          "status": "unknown",
+          "verification": "needs_review",
+          "beneficiary": "team",
+          "season": null,
+          "individual_eligible": "unknown",
+          "plans": [],
+          "physical_rewards": "unknown",
+          "fund_use": null,
+          "official_url": null,
+          "url_label": null,
+          "notes": [
+            "公式サイト(メニュー、ページ下部まで)と公式Xの投稿を探したが、ファンクラブや寄付の案内は見つかっていない(2027年1月1日)。",
+            "公式サイトには選手の「お気に入り登録」の機能と、オンラインショップがある。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "kinan-top"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": null
+        }
+      ],
+      "sns": [
+        "https://x.com/KINANRacingTeam",
+        "https://www.instagram.com/kinanracingteam/",
+        "https://www.facebook.com/KINANRacingTeam/",
+        "https://www.youtube.com/c/KINANRacingTeam"
+      ],
+      "priority": "高"
     },
     {
-     "id": "velolien-webpartner",
-     "type": "sponsorship",
-     "title": "2027地域支援WEBパートナー",
-     "status": "inquiry_only",
-     "verification": "verified_primary",
-     "beneficiary": "team",
-     "season": 2027,
-     "individual_eligible": "unknown",
-     "plans": [
-      {
-       "name": "5万円パートナー",
-       "jpy": 50000,
-       "unit": "年額",
-       "note": "税別"
-      },
-      {
-       "name": "10万円パートナー",
-       "jpy": 100000,
-       "unit": "年額",
-       "note": "税別"
-      },
-      {
-       "name": "15万円パートナー",
-       "jpy": 150000,
-       "unit": "年額",
-       "note": "税別"
-      }
-     ],
-     "physical_rewards": "unknown",
-     "fund_use": null,
-     "official_url": "https://www.velolien.co.jp/news/921",
-     "url_label": "公式のお知らせを開く",
-     "notes": [
-      "2026年10月15日のお知らせ。チラシの画像に、年5万円、10万円、15万円(いずれも税別)の3区分が書かれている。",
-      "チラシは「パートナー企業様を募集」としており、企業向けの募集。個人が申し込めるかは書かれていない。",
-      "見返りはサイトへの掲載、SNSでの紹介、公式画像の提供、選手の訪問(区分による)。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "velolien-news921"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": "2027-01-01"
-    }
-   ],
-   "sns": [],
-   "priority": "最優先"
-  },
-  {
-   "no": 15,
-   "id": "igname",
-   "name": "イナーメ信濃山形",
-   "aliases": [],
-   "official_website": "https://www.igname.net/teams",
-   "region": "長野",
-   "summary": "公式ページに、個人が支援する制度の案内は見当たらなかった。",
-   "programs": [
+      "no": 4,
+      "id": "shimano-racing",
+      "name": "シマノレーシング",
+      "aliases": [],
+      "official_website": "https://www.shimano.com/jp/shimano_racing/",
+      "region": "大阪",
+      "summary": "公式ページに、個人が支援する制度の案内は見当たらなかった。",
+      "programs": [
+        {
+          "id": "shimano-none",
+          "type": "other",
+          "title": "個人向けの支援制度",
+          "status": "unknown",
+          "verification": "needs_review",
+          "beneficiary": "team",
+          "season": null,
+          "individual_eligible": "unknown",
+          "plans": [],
+          "physical_rewards": "unknown",
+          "fund_use": null,
+          "official_url": null,
+          "url_label": null,
+          "notes": [
+            "公式サイトと公式Instagramのプロフィールを読んだが、個人向けの支援の案内は見つかっていない(2027年1月1日)。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "shimano-top"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": null
+        }
+      ],
+      "sns": [
+        "https://www.instagram.com/shimano.racing/",
+        "https://www.youtube.com/channel/UCvPECVp_-UXEM2ELTAfP39w/videos"
+      ],
+      "priority": "高"
+    },
     {
-     "id": "igname-none",
-     "type": "other",
-     "title": "個人向けの支援制度",
-     "status": "unknown",
-     "verification": "needs_review",
-     "beneficiary": "team",
-     "season": null,
-     "individual_eligible": "unknown",
-     "plans": [],
-     "physical_rewards": "unknown",
-     "fund_use": null,
-     "official_url": null,
-     "url_label": null,
-     "notes": [
-      "公式のnoteとInstagramで活動を発信している。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "igname-teams"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": null
-    }
-   ],
-   "sns": [
-    "https://note.com/wise_turtle9684",
-    "https://www.instagram.com/igname_jpt_official/"
-   ],
-   "priority": "高"
-  },
-  {
-   "no": 16,
-   "id": "next-test-set",
-   "name": "NEXT TEST SET",
-   "aliases": [],
-   "official_website": "https://next-cycling.com/",
-   "region": "未確認",
-   "summary": "公式サイトは概要しか読み取れず、支援制度の有無は未確認。",
-   "programs": [
+      "no": 5,
+      "id": "gunma-mammoth",
+      "name": "群馬マンモスレーシング",
+      "aliases": [
+        "Mammoth Racing"
+      ],
+      "official_website": "https://cycleclub.jp/pages/mammoth",
+      "region": "群馬",
+      "summary": "公式ページに、協賛の申し込みは運営母体のCC.jpへ問い合わせるよう書かれている。毎週末に届く無料のニュースレターがある。個人向けの会員制度や金額は書かれていない。",
+      "programs": [
+        {
+          "id": "mammoth-sponsorship",
+          "type": "sponsorship",
+          "title": "協賛の問い合わせ",
+          "status": "inquiry_only",
+          "verification": "verified_primary",
+          "beneficiary": "team",
+          "season": null,
+          "individual_eligible": "unknown",
+          "plans": [],
+          "physical_rewards": "unknown",
+          "fund_use": null,
+          "official_url": "https://cycleclub.jp/pages/mammoth",
+          "url_label": "公式のチームページを開く",
+          "notes": [
+            "公式ページの問い合わせ欄に、加入希望、協賛、取材の申し込みは運営母体のCC.jpへ問い合わせるよう書かれている(2027年1月1日に確認)。",
+            "個人が対象か、金額、物品の有無は書かれていない。ファンクラブや寄付の案内はない。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "mammoth-page"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01"
+        },
+        {
+          "beneficiary": "team",
+          "season": null,
+          "individual_eligible": "yes",
+          "plans": [],
+          "physical_rewards": "none_explicit",
+          "fund_use": null,
+          "official_url": "https://cycleclub.jp/pages/stories",
+          "url_label": "公式の登録ページを開く",
+          "deadline": null,
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01",
+          "verification": "verified_primary",
+          "type": "follow",
+          "status": "open_undated",
+          "id": "mammoth-newsletter",
+          "title": "CC.jp NEWSLETTER(毎週末配信)",
+          "notes": [
+            "運営母体CC.jpのニュースレター。毎週末、最新号がメールで届くと書かれている(2027年1月1日に確認)。",
+            "チームのレース報告やキッズスクールの報告が載っている。メールアドレスの登録欄がある。"
+          ],
+          "evidence_ids": [
+            "mammoth-newsletter-page"
+          ]
+        }
+      ],
+      "sns": [],
+      "priority": "最優先"
+    },
     {
-     "id": "nts-none",
-     "type": "other",
-     "title": "個人向けの支援制度",
-     "status": "unknown",
-     "verification": "needs_review",
-     "beneficiary": "team",
-     "season": null,
-     "individual_eligible": "unknown",
-     "plans": [],
-     "physical_rewards": "unknown",
-     "fund_use": null,
-     "official_url": null,
-     "url_label": null,
-     "notes": [
-      "公式サイトから読み取れたのは、若手育成と社会貢献を軸に活動するという概要だけ。",
-      "前身のチームの制度を、このチームの制度として扱わない。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "nts-top"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": null
-    }
-   ],
-   "sns": [],
-   "priority": "最優先"
-  },
-  {
-   "no": 17,
-   "id": "kyoto-sangyo-univ",
-   "name": "京都産業大学",
-   "aliases": [
-    "京産大 自転車競技部"
-   ],
-   "official_website": "https://www.kyoto-su.ac.jp/",
-   "region": "京都",
-   "summary": "大学の「KSUクラブ応援募金」で自転車競技部を指定して寄付できる。寄付は施設費、運営費、遠征費などに使われる。",
-   "programs": [
+      "no": 6,
+      "id": "yowamushi-pedal",
+      "name": "弱虫ペダル サイクリングチーム",
+      "aliases": [],
+      "official_website": "https://yowapedact.com/",
+      "region": "東京ほか",
+      "summary": "チーム独自の個人向け支援制度は見当たらなかった。若手の欧州遠征を支えるRTAのパートナーとして2027年も参加すると報じられている。",
+      "programs": [
+        {
+          "id": "yowapeda-none",
+          "type": "other",
+          "title": "個人向けの支援制度",
+          "status": "unknown",
+          "verification": "needs_review",
+          "beneficiary": "team",
+          "season": null,
+          "individual_eligible": "unknown",
+          "plans": [],
+          "physical_rewards": "unknown",
+          "fund_use": null,
+          "official_url": null,
+          "url_label": null,
+          "notes": [
+            "公式トップにあるスポンサーは企業のみ。",
+            "RTAのクラウドファンディングはチームへの支援ではない。「Jプロツアー以外の支援」を参照。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "yowapeda-top",
+            "cw-rta-2027"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": null
+        }
+      ],
+      "sns": [
+        "https://www.facebook.com/yowapedaCX"
+      ],
+      "priority": "高",
+      "notes": "公式Facebook(2026-12-25)で、RTAの欧州遠征クラウドファンディングを資金面を含めて支えていると紹介。チーム自身の募集は見当たらない。"
+    },
     {
-     "id": "ksu-bokin",
-     "type": "donation",
-     "title": "KSUクラブ応援募金(自転車競技部を指定)",
-     "status": "open_undated",
-     "verification": "verified_primary",
-     "beneficiary": "university_club",
-     "season": null,
-     "individual_eligible": "yes",
-     "plans": [
-      {
-       "name": "寄付",
-       "jpy": null,
-       "unit": "任意",
-       "note": "金額の単位は記載なし"
-      }
-     ],
-     "physical_rewards": "unknown",
-     "fund_use": "指定したクラブの施設費、運営費、遠征費など(大学の説明)。Jプロツアーのレースだけに使われるわけではない。",
-     "official_url": "https://www.kyoto-su.ac.jp/bokin/bokin_club/",
-     "url_label": "大学の募金案内を開く",
-     "notes": [
-      "支援できるクラブの一覧に「自転車競技部」がある。",
-      "申込はゆうちょの払込取扱票か、クレジットカードによるインターネット決済。",
-      "返礼品の記載はない。寄付者は芳名録に載る(匿名も選べる)。",
-      "大学は寄付控除の対象になると説明している。詳しい条件は大学の案内で確認する。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "ksu-club",
-      "ksu-list"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": "2027-01-01"
-    }
-   ],
-   "sns": [],
-   "priority": "通常"
-  },
-  {
-   "no": 18,
-   "id": "hpcjc",
-   "name": "HPCJC-BRIDGESTONE-NIPPO",
-   "aliases": [
-    "HPCJC"
-   ],
-   "official_website": "https://japanhpc.com/",
-   "region": "静岡",
-   "summary": "チームへ直接支援する制度は未確認。関係の深いJCF(日本自転車競技連盟)への寄付は、チームへの支援とは別に「チーム以外の支援」に載せている。",
-   "programs": [
+      "no": 7,
+      "id": "vc-fukuoka",
+      "name": "VC FUKUOKA",
+      "aliases": [
+        "VC福岡"
+      ],
+      "official_website": "https://vc-fukuoka.com/",
+      "region": "福岡",
+      "summary": "2027年のファンクラブを募集中。2区分で、特典はイベント参加費の割引が中心。",
+      "programs": [
+        {
+          "id": "vcfukuoka-fanclub",
+          "type": "fanclub",
+          "title": "2027年 ファンクラブ",
+          "status": "open_2027",
+          "verification": "verified_primary",
+          "beneficiary": "team",
+          "season": 2027,
+          "individual_eligible": "yes",
+          "plans": [
+            {
+              "name": "プレミアムプラン",
+              "jpy": 20000,
+              "unit": "年額",
+              "note": "税込"
+            },
+            {
+              "name": "ライトプラン",
+              "jpy": 5000,
+              "unit": "年額",
+              "note": "税込"
+            }
+          ],
+          "physical_rewards": "unknown",
+          "fund_use": null,
+          "official_url": "https://vc-fukuoka.com/fanclub/",
+          "url_label": "公式のファンクラブ案内を開く",
+          "notes": [
+            "会員期間は2027年1月1日から12月31日。",
+            "公式ページに載っている特典は、ヒルクライムチャレンジ各回500円割引、シーズンエンドパーティーとCYCLING DAYの参加費1,000円割引、会員限定の観戦イベント。物品の記載はない。",
+            "プレミアムだけの特典は記載がなく、物品が付かないとまでは言えない。",
+            "支払いは銀行振込で、申込後3日以内。振込先は公式の申込フォームで確認する。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "vcfukuoka-fanclub-page",
+            "vcfukuoka-form"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01"
+        },
+        {
+          "beneficiary": "team",
+          "season": 2027,
+          "individual_eligible": "unknown",
+          "plans": [],
+          "physical_rewards": "unknown",
+          "fund_use": null,
+          "official_url": "https://vc-fukuoka.com/news/261130_news/",
+          "url_label": "公式のお知らせを開く",
+          "deadline": null,
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01",
+          "verification": "verified_primary",
+          "id": "vcfukuoka-microsponsor",
+          "type": "sponsorship",
+          "title": "2027年 マイクロスポンサー",
+          "status": "inquiry_only",
+          "notes": [
+            "2026年11月30日のお知らせ。2027年シーズンの活動を応援する企業、店舗、個人事業主を募集している。",
+            "金額は決まっておらず、予算や要望に応じて個別に相談する形。",
+            "事業をしていない個人が対象かは書かれていない。"
+          ],
+          "evidence_ids": [
+            "vcfukuoka-microsponsor-news"
+          ]
+        }
+      ],
+      "sns": [
+        "https://x.com/vc_fukuoka",
+        "https://www.instagram.com/vc_fukuoka/",
+        "https://www.facebook.com/vcfukuoka"
+      ],
+      "priority": "通常"
+    },
     {
-     "id": "hpcjc-none",
-     "type": "other",
-     "title": "チームへ直接の支援制度",
-     "status": "unknown",
-     "verification": "needs_review",
-     "beneficiary": "team",
-     "season": null,
-     "individual_eligible": "unknown",
-     "plans": [],
-     "physical_rewards": "unknown",
-     "fund_use": null,
-     "official_url": null,
-     "url_label": null,
-     "notes": [
-      "JCFへの寄付でこのチームを指定できるかは未確認。",
-      "チームの公式サイトは今回まだ確認していない。"
-     ],
-     "deadline": null,
-     "evidence_ids": [],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": null
-    }
-   ],
-   "sns": [],
-   "priority": "高"
-  },
-  {
-   "no": 19,
-   "id": "sparkle-oita",
-   "name": "Sparkle Oita Racing Team",
-   "aliases": [
-    "スパークルおおいた"
-   ],
-   "official_website": "https://sparkle-oita.jp/",
-   "region": "大分",
-   "summary": "公式ページの案内は2026年シーズンのまま。2027年度の募集は未確認。",
-   "programs": [
+      "no": 8,
+      "id": "team-cyclers",
+      "name": "Team Cyclers",
+      "aliases": [
+        "Team Cyclers SNEL"
+      ],
+      "official_website": "https://www.teamcyclers-bicycle.com/",
+      "region": "東京",
+      "summary": "公式サイトのトップに、個人が支援する制度の案内は見当たらなかった。",
+      "programs": [
+        {
+          "id": "cyclers-none",
+          "type": "other",
+          "title": "個人向けの支援制度",
+          "status": "unknown",
+          "verification": "needs_review",
+          "beneficiary": "team",
+          "season": null,
+          "individual_eligible": "unknown",
+          "plans": [],
+          "physical_rewards": "unknown",
+          "fund_use": null,
+          "official_url": null,
+          "url_label": null,
+          "notes": [
+            "公式サイトと公式Instagramのプロフィールを読んだが、個人向けの支援の案内は見つかっていない(2027年1月1日)。",
+            "PARTNERSのページがあるが、中身は未確認。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "cyclers-top"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": null
+        }
+      ],
+      "sns": [
+        "https://www.instagram.com/teamcyclerssnel/"
+      ],
+      "priority": "高"
+    },
     {
-     "id": "sparkle-club-2026",
-     "type": "fanclub",
-     "title": "2026年シーズン サポーターズクラブ",
-     "status": "past",
-     "verification": "verified_primary",
-     "beneficiary": "team",
-     "season": 2026,
-     "individual_eligible": "yes",
-     "plans": [
-      {
-       "name": "ゴールド会員",
-       "jpy": 50000,
-       "unit": "年額",
-       "note": null
-      },
-      {
-       "name": "シルバー会員",
-       "jpy": 15000,
-       "unit": "年額",
-       "note": null
-      },
-      {
-       "name": "ブルー会員",
-       "jpy": 3000,
-       "unit": "年額",
-       "note": "税込"
-      }
-     ],
-     "physical_rewards": "included",
-     "fund_use": null,
-     "official_url": "https://sparkle-oita.jp/club/",
-     "url_label": "公式のサポーターズクラブ案内を開く",
-     "notes": [
-      "会員期間は入会したシーズンの12月31日まで。2026年分は終了している。",
-      "全会員に会員カード、ステッカー、メールマガジン、グッズ割引。上位はフォトブック、レプリカジャージなど。",
-      "2027年度の案内は公式ページにまだない。前年の申込フォームを今年の受付と見なさない。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "sparkle-club"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": "2027-01-01"
-    }
-   ],
-   "sns": [],
-   "priority": "最優先"
-  },
-  {
-   "no": 20,
-   "id": "irc-cycling",
-   "name": "iRCタイヤサイクリングチーム",
-   "aliases": [
-    "チームユーラシア-iRCタイヤ",
-    "TEAM EURASIA - iRC TIRE"
-   ],
-   "official_website": "https://sunbrave.jp/",
-   "region": "埼玉・新潟ほか",
-   "summary": "noteの月額メンバーシップ(500円)は終了が告知された。2027年の新しい制度は未確認。",
-   "programs": [
+      "no": 9,
+      "id": "enshare",
+      "name": "備後しまなみ eNShare",
+      "aliases": [
+        "eNShare"
+      ],
+      "official_website": "https://enshare.jp/",
+      "region": "広島",
+      "summary": "商品を買って応援する形のサポーターズクラブがある。2026年1月に紅八朔を販売した。2027年の販売は未確認。",
+      "programs": [
+        {
+          "id": "enshare-supporters",
+          "type": "purchase_support",
+          "title": "サポーターズクラブ(商品の購入で応援)",
+          "status": "past",
+          "verification": "verified_primary",
+          "beneficiary": "team",
+          "season": 2026,
+          "individual_eligible": "yes",
+          "plans": [],
+          "physical_rewards": "included",
+          "fund_use": "公式の説明では、購入がチームの運営支援と、しまなみ海道の景観と農業を守る活動の支えになる。",
+          "official_url": "https://enshare.jp/supporters-club",
+          "url_label": "公式のサポーターズクラブ案内を開く",
+          "notes": [
+            "第一弾として、eNShareファームの紅八朔とチームのサコッシュを販売すると記載。",
+            "2026年1月22日に紅八朔の発売を告知。価格と販売期間は記事に記載なし。",
+            "寄付ではなく商品の購入。寄付だけができるかは記載なし。",
+            "2027年の販売時期は未確認。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "enshare-sc",
+            "enshare-hassaku"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01"
+        }
+      ],
+      "sns": [
+        "https://x.com/enshare2017",
+        "https://www.instagram.com/bingoshimanamienshare/",
+        "https://www.facebook.com/enshare.racing.team"
+      ],
+      "priority": "高"
+    },
     {
-     "id": "irc-note-membership",
-     "type": "digital_membership",
-     "title": "noteメンバーシップ「ファンクラブ応援プラン」",
-     "status": "ended",
-     "verification": "verified_primary",
-     "beneficiary": "team",
-     "season": 2026,
-     "individual_eligible": "yes",
-     "plans": [
-      {
-       "name": "ファンクラブ応援プラン",
-       "jpy": 500,
-       "unit": "月額",
-       "note": "税込"
-      }
-     ],
-     "physical_rewards": "digital_only",
-     "fund_use": null,
-     "official_url": "https://note.com/sunbrave/n/n09a5ee908554",
-     "url_label": "公式のお知らせ(note)を開く",
-     "notes": [
-      "2026年12月28日に「2027年からのチーム名変更とメンバーシップ終了のお知らせ」を公開。",
-      "noteに加入の入口が残っていても、新規の加入は勧めない。",
-      "2027年の新しい支援制度は未確認。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "irc-note-notice"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": "2027-01-01"
-    }
-   ],
-   "sns": [],
-   "priority": "最優先"
-  },
-  {
-   "no": 21,
-   "id": "enbarr-tokyo",
-   "name": "エンバー東京",
-   "aliases": [
-    "ENBARR TOKYO"
-   ],
-   "official_website": null,
-   "region": "東京",
-   "summary": "2027年から参戦する新チーム。公式サイトと支援制度はまだ確認できていない。",
-   "programs": [
+      "no": 10,
+      "id": "cielbleu-kagoshima",
+      "name": "シエルブルー鹿屋かごしま",
+      "aliases": [
+        "シエルブルー鹿屋",
+        "CIEL BLEU KANOYA"
+      ],
+      "official_website": "https://cielbleu-kanoya.com/",
+      "region": "鹿児島",
+      "summary": "個人サポーター「青党」の案内が公開されている。年度の記載がなく、2027年度の受付かは未確認。個人スポンサーも募集している。",
+      "programs": [
+        {
+          "id": "cielbleu-aoto",
+          "type": "fanclub",
+          "title": "個人サポーター(青党)",
+          "status": "listed_undated",
+          "verification": "verified_primary",
+          "beneficiary": "team",
+          "season": null,
+          "individual_eligible": "yes",
+          "plans": [
+            {
+              "name": "プラチナ Black",
+              "jpy": 10000,
+              "unit": "不明",
+              "note": null
+            },
+            {
+              "name": "スペシャル Red",
+              "jpy": 5000,
+              "unit": "不明",
+              "note": null
+            },
+            {
+              "name": "スタンダード Blue",
+              "jpy": 3000,
+              "unit": "不明",
+              "note": null
+            }
+          ],
+          "physical_rewards": "unknown",
+          "fund_use": null,
+          "official_url": "https://cielbleu-kanoya.com/個人サポーター/",
+          "url_label": "公式の個人サポーター案内を開く",
+          "notes": [
+            "特典はグッズとイベント参加費の割引、オープンチャットへの参加。会員証は電子で、メールで届くと記載。",
+            "物品の配送があるかは記載なし。",
+            "ページに年度の記載がない。2027年度の受付かは公式で確認が必要。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "cielbleu-aoto-page"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01"
+        },
+        {
+          "id": "cielbleu-sponsor",
+          "type": "sponsorship",
+          "title": "スポンサー募集(個人も対象)",
+          "status": "inquiry_only",
+          "verification": "verified_primary",
+          "beneficiary": "team",
+          "season": null,
+          "individual_eligible": "yes",
+          "plans": [],
+          "physical_rewards": "unknown",
+          "fund_use": null,
+          "official_url": "https://cielbleu-kanoya.com/スポンサー募集のご案内/",
+          "url_label": "公式のスポンサー募集案内を開く",
+          "notes": [
+            "「企業から個人の方まで広くスポンサーを募集」と記載。金額と返礼は記載なし。問い合わせが必要。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "cielbleu-sponsor-page"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01"
+        }
+      ],
+      "sns": [
+        "https://x.com/Cielbleukanoya",
+        "https://www.instagram.com/ciel_bleu_kanoya/"
+      ],
+      "priority": "最優先"
+    },
     {
-     "id": "enbarr-none",
-     "type": "other",
-     "title": "個人向けの支援制度",
-     "status": "unknown",
-     "verification": "needs_review",
-     "beneficiary": "team",
-     "season": null,
-     "individual_eligible": "unknown",
-     "plans": [],
-     "physical_rewards": "unknown",
-     "fund_use": null,
-     "official_url": null,
-     "url_label": null,
-     "notes": [
-      "報道によると運営はエンバー東京株式会社(東京都青梅市)で、西村大輝氏が立ち上げた。",
-      "公式サイトと公式SNSは未確認。確認できるまでリンクを載せない。"
-     ],
-     "deadline": null,
-     "evidence_ids": [
-      "funq-enbarr"
-     ],
-     "extra_fee": null,
-     "progress": null,
-     "first_seen_at": "2027-01-01",
-     "last_verified_at": null
+      "no": 11,
+      "id": "inagi-fiets",
+      "name": "稲城FIETSクラスアクト",
+      "aliases": [],
+      "official_website": "https://inagifiets.wixsite.com/fietsgroen",
+      "region": "東京",
+      "summary": "有料の支援制度は見当たらなかった。メールマガジンに登録すると限定のレースレポートが届く。",
+      "programs": [
+        {
+          "id": "inagi-mail",
+          "type": "follow",
+          "title": "メールマガジン登録",
+          "status": "open_undated",
+          "verification": "verified_primary",
+          "beneficiary": "team",
+          "season": null,
+          "individual_eligible": "yes",
+          "plans": [
+            {
+              "name": "登録",
+              "jpy": null,
+              "unit": "不明",
+              "note": "会費の記載なし"
+            }
+          ],
+          "physical_rewards": "unknown",
+          "fund_use": null,
+          "official_url": "https://inagifiets.wixsite.com/fietsgroen",
+          "url_label": "公式サイトを開く",
+          "notes": [
+            "公式サイトでメールマガジンの登録を受け付けている(2027年1月1日に確認)。",
+            "お金の支援の制度ではない。スポンサーのページがあるが、個人向けかどうかは未確認。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "inagi-top"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01"
+        }
+      ],
+      "sns": [
+        "https://x.com/fiets_Inagi"
+      ],
+      "priority": "高"
+    },
+    {
+      "no": 12,
+      "id": "levante-fuji",
+      "name": "レバンテフジ静岡",
+      "aliases": [
+        "LEVANTE FUJI SHIZUOKA"
+      ],
+      "official_website": "https://www.levantefuji.jp/",
+      "region": "静岡",
+      "summary": "サポータークラブとパートナーのページは、どちらも「2027年シーズンへの切り替えに伴い更新準備中」の告知だけになっている。募集はまだ始まっていない。",
+      "programs": [
+        {
+          "id": "levante-supporter",
+          "type": "fanclub",
+          "title": "サポータークラブ",
+          "status": "upcoming",
+          "verification": "verified_primary",
+          "beneficiary": "team",
+          "season": 2027,
+          "individual_eligible": "unknown",
+          "plans": [],
+          "physical_rewards": "unknown",
+          "fund_use": null,
+          "official_url": "https://www.levantefuji.jp/supporter-club/",
+          "url_label": "公式のサポータークラブ案内を開く",
+          "notes": [
+            "ページの中身は画像1枚で、「サポータークラブは、2027年シーズンへの切り替えに伴い、ただいま更新準備中です」と書かれている(2027年1月1日に確認)。",
+            "2027年の区分、金額、募集開始日はまだ書かれていない。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "levante-sc"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01"
+        },
+        {
+          "id": "levante-sponsor",
+          "type": "sponsorship",
+          "title": "パートナー(スポンサー)",
+          "status": "upcoming",
+          "verification": "verified_primary",
+          "beneficiary": "team",
+          "season": 2027,
+          "individual_eligible": "unknown",
+          "plans": [],
+          "physical_rewards": "unknown",
+          "fund_use": null,
+          "official_url": "https://www.levantefuji.jp/sponsor/",
+          "url_label": "公式のスポンサー案内を開く",
+          "notes": [
+            "ページの中身は画像1枚で、「パートナー情報は、2027年シーズンへの切り替えに伴い、ただいま更新準備中です」と書かれている(2027年1月1日に確認)。",
+            "個人が対象か、金額は書かれていない。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "levante-sponsor-page"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01"
+        }
+      ],
+      "sns": [
+        "https://x.com/levantefuji",
+        "https://www.instagram.com/levante_fuji/",
+        "https://www.facebook.com/levantefuji"
+      ],
+      "priority": "高"
+    },
+    {
+      "no": 13,
+      "id": "avenir-yamanashi",
+      "name": "アヴニールサイクリング山梨",
+      "aliases": [],
+      "official_website": "https://avenir-cycling.jp/",
+      "region": "山梨",
+      "summary": "2026年夏に、公式Xで合宿への支援(物品を贈る形)を呼びかけた。今の募集と、会員制度は確認できていない。",
+      "programs": [
+        {
+          "id": "avenir-none",
+          "type": "other",
+          "title": "個人向けの支援制度",
+          "status": "unknown",
+          "verification": "needs_review",
+          "beneficiary": "team",
+          "season": null,
+          "individual_eligible": "unknown",
+          "plans": [],
+          "physical_rewards": "unknown",
+          "fund_use": null,
+          "official_url": null,
+          "url_label": null,
+          "notes": [
+            "引継ぎ情報に、過去のSNSで合宿への支援を呼びかけた形跡があるとされる。元の投稿は未確認で、日時も内容も断定しない。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "avenir-top"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": null
+        },
+        {
+          "beneficiary": "team",
+          "season": 2026,
+          "individual_eligible": "yes",
+          "plans": [],
+          "physical_rewards": "unknown",
+          "fund_use": null,
+          "official_url": "https://x.com/AvenirYY",
+          "url_label": "公式Xを開く",
+          "deadline": null,
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01",
+          "verification": "verified_primary",
+          "id": "avenir-camp-2026",
+          "type": "purchase_support",
+          "title": "合宿への支援のお願い(2026年夏)",
+          "status": "past",
+          "notes": [
+            "2026年7月31日に公式Xで「アヴニール合宿 ご支援のお願い」を投稿。通販サイトの「ほしい物リスト」から物品を贈る形だった。",
+            "今の募集があるかは確認できていない。公式サイトには支援の案内がない。"
+          ],
+          "evidence_ids": [
+            "avenir-x"
+          ]
+        }
+      ],
+      "sns": [
+        "https://x.com/AvenirYY",
+        "https://www.facebook.com/AvenirYY",
+        "https://www.instagram.com/avenircyclingyamanashi"
+      ],
+      "priority": "最優先"
+    },
+    {
+      "no": 14,
+      "id": "velolien-ehime",
+      "name": "ヴェロリアン愛媛",
+      "aliases": [
+        "ヴェロリアン松山"
+      ],
+      "official_website": "https://www.velolien.co.jp/",
+      "region": "愛媛",
+      "summary": "会員制度「ヴェロサポ」は公式ショップで募集すると書かれているが、今は会員の商品がない。2027年の「地域支援WEBパートナー」は年5万円からで、企業向けの募集。無料の公式LINEもある。",
+      "programs": [
+        {
+          "id": "velolien-velosapo",
+          "type": "fanclub",
+          "title": "ヴェロサポ会員",
+          "status": "ended",
+          "verification": "verified_primary",
+          "beneficiary": "team",
+          "season": null,
+          "individual_eligible": "unknown",
+          "plans": [],
+          "physical_rewards": "unknown",
+          "fund_use": "選手活動費、遠征費、機材費、地域イベントの運営(公式ショップの説明)",
+          "official_url": "https://velolien.official.ec/categories/7238972",
+          "url_label": "公式ショップの会員カテゴリを開く",
+          "notes": [
+            "公式ショップの「ヴェロサポ会員」カテゴリに商品がない(2027年1月1日時点)。",
+            "2027年度の募集があるかは未確認。商品がないことは、制度の終了を意味するとは限らない。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "velolien-shop",
+            "velolien-shop-top"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01"
+        },
+        {
+          "id": "velolien-webpartner",
+          "type": "sponsorship",
+          "title": "2027地域支援WEBパートナー",
+          "status": "inquiry_only",
+          "verification": "verified_primary",
+          "beneficiary": "team",
+          "season": 2027,
+          "individual_eligible": "unknown",
+          "plans": [
+            {
+              "name": "5万円パートナー",
+              "jpy": 50000,
+              "unit": "年額",
+              "note": "税別"
+            },
+            {
+              "name": "10万円パートナー",
+              "jpy": 100000,
+              "unit": "年額",
+              "note": "税別"
+            },
+            {
+              "name": "15万円パートナー",
+              "jpy": 150000,
+              "unit": "年額",
+              "note": "税別"
+            }
+          ],
+          "physical_rewards": "unknown",
+          "fund_use": null,
+          "official_url": "https://www.velolien.co.jp/news/921",
+          "url_label": "公式のお知らせを開く",
+          "notes": [
+            "2026年10月15日のお知らせ。チラシの画像に、年5万円、10万円、15万円(いずれも税別)の3区分が書かれている。",
+            "チラシは「パートナー企業様を募集」としており、企業向けの募集。個人が申し込めるかは書かれていない。",
+            "見返りはサイトへの掲載、SNSでの紹介、公式画像の提供、選手の訪問(区分による)。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "velolien-news921"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01"
+        },
+        {
+          "beneficiary": "team",
+          "season": null,
+          "individual_eligible": "yes",
+          "plans": [],
+          "physical_rewards": "none_explicit",
+          "fund_use": null,
+          "official_url": "https://www.velolien.co.jp/",
+          "url_label": "公式サイトを開く",
+          "deadline": null,
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01",
+          "verification": "verified_primary",
+          "type": "follow",
+          "status": "open_undated",
+          "id": "velolien-line",
+          "title": "公式LINE",
+          "notes": [
+            "公式サイトの「FANCLUB」欄で、公式LINEへの登録を案内している(2027年1月1日に確認)。登録は無料。"
+          ],
+          "evidence_ids": [
+            "velolien-top"
+          ]
+        }
+      ],
+      "sns": [
+        "https://x.com/Velolien_M",
+        "https://www.instagram.com/velolien_matsuyama/"
+      ],
+      "priority": "最優先"
+    },
+    {
+      "no": 15,
+      "id": "igname",
+      "name": "イナーメ信濃山形",
+      "aliases": [],
+      "official_website": "https://www.igname.net/teams",
+      "region": "長野",
+      "summary": "公式ページに、個人が支援する制度の案内は見当たらなかった。",
+      "programs": [
+        {
+          "id": "igname-none",
+          "type": "other",
+          "title": "個人向けの支援制度",
+          "status": "unknown",
+          "verification": "needs_review",
+          "beneficiary": "team",
+          "season": null,
+          "individual_eligible": "unknown",
+          "plans": [],
+          "physical_rewards": "unknown",
+          "fund_use": null,
+          "official_url": null,
+          "url_label": null,
+          "notes": [
+            "公式のnoteとInstagramで活動を発信している。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "igname-teams"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": null
+        },
+        {
+          "type": "follow",
+          "status": "open_undated",
+          "verification": "verified_primary",
+          "beneficiary": "team",
+          "season": null,
+          "individual_eligible": "yes",
+          "plans": [],
+          "physical_rewards": "none_explicit",
+          "fund_use": null,
+          "deadline": null,
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01",
+          "id": "igname-note",
+          "title": "公式note「Inside Igname」",
+          "official_url": "https://note.com/wise_turtle9684",
+          "url_label": "公式noteを開く",
+          "notes": [
+            "チーム公式のブログ。選手紹介、活動報告、サプライヤー紹介を無料で読める(2027年1月1日に確認)。",
+            "有料の会員や有料記事の表示はなかった。"
+          ],
+          "evidence_ids": [
+            "igname-note-page"
+          ]
+        }
+      ],
+      "sns": [
+        "https://note.com/wise_turtle9684",
+        "https://www.instagram.com/igname_jpt_official/"
+      ],
+      "priority": "高"
+    },
+    {
+      "no": 16,
+      "id": "next-test-set",
+      "name": "NEXT TEST SET",
+      "aliases": [],
+      "official_website": "https://next-cycling.com/",
+      "region": "未確認",
+      "summary": "公式サイトと公式Xを読んだが、個人向けの支援の案内は見つかっていない。",
+      "programs": [
+        {
+          "id": "nts-none",
+          "type": "other",
+          "title": "個人向けの支援制度",
+          "status": "unknown",
+          "verification": "needs_review",
+          "beneficiary": "team",
+          "season": null,
+          "individual_eligible": "unknown",
+          "plans": [],
+          "physical_rewards": "unknown",
+          "fund_use": null,
+          "official_url": null,
+          "url_label": null,
+          "notes": [
+            "公式サイトをブラウザで読めた(2027年1月1日)。メニューは理念、選手、レース、ニュース、パートナー、問い合わせで、個人向けの支援の案内はない。",
+            "公式Xの投稿を支援に関する言葉で探したが、該当する投稿はなかった。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "nts-top"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": null
+        }
+      ],
+      "sns": [
+        "https://x.com/NextTestSet",
+        "https://www.instagram.com/next.testset"
+      ],
+      "priority": "最優先"
+    },
+    {
+      "no": 17,
+      "id": "kyoto-sangyo-univ",
+      "name": "京都産業大学",
+      "aliases": [
+        "京産大 自転車競技部"
+      ],
+      "official_website": "https://www.kyoto-su.ac.jp/",
+      "region": "京都",
+      "summary": "大学の「KSUクラブ応援募金」で自転車競技部を指定して寄付できる。寄付は施設費、運営費、遠征費などに使われる。",
+      "programs": [
+        {
+          "id": "ksu-bokin",
+          "type": "donation",
+          "title": "KSUクラブ応援募金(自転車競技部を指定)",
+          "status": "open_undated",
+          "verification": "verified_primary",
+          "beneficiary": "university_club",
+          "season": null,
+          "individual_eligible": "yes",
+          "plans": [
+            {
+              "name": "寄付",
+              "jpy": null,
+              "unit": "任意",
+              "note": "金額の単位は記載なし"
+            }
+          ],
+          "physical_rewards": "unknown",
+          "fund_use": "指定したクラブの施設費、運営費、遠征費など(大学の説明)。Jプロツアーのレースだけに使われるわけではない。",
+          "official_url": "https://www.kyoto-su.ac.jp/bokin/bokin_club/",
+          "url_label": "大学の募金案内を開く",
+          "notes": [
+            "支援できるクラブの一覧に「自転車競技部」がある。",
+            "申込はゆうちょの払込取扱票か、クレジットカードによるインターネット決済。",
+            "返礼品の記載はない。寄付者は芳名録に載る(匿名も選べる)。",
+            "大学は寄付控除の対象になると説明している。詳しい条件は大学の案内で確認する。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "ksu-club",
+            "ksu-list"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01"
+        }
+      ],
+      "sns": [],
+      "priority": "通常"
+    },
+    {
+      "no": 18,
+      "id": "hpcjc",
+      "name": "HPCJC-BRIDGESTONE-NIPPO",
+      "aliases": [
+        "HPCJC"
+      ],
+      "official_website": "https://japanhpc.com/",
+      "region": "静岡",
+      "summary": "チームへ直接支援する制度は未確認。関係の深いJCF(日本自転車競技連盟)への寄付は、チームへの支援とは別に「Jプロツアー以外の支援」に載せている。",
+      "programs": [
+        {
+          "id": "hpcjc-none",
+          "type": "other",
+          "title": "チームへ直接の支援制度",
+          "status": "unknown",
+          "verification": "needs_review",
+          "beneficiary": "team",
+          "season": null,
+          "individual_eligible": "unknown",
+          "plans": [],
+          "physical_rewards": "unknown",
+          "fund_use": null,
+          "official_url": null,
+          "url_label": null,
+          "notes": [
+            "公式サイトを読んだが、個人が申し込める制度は見つかっていない(2027年1月1日)。支援者として団体と企業が紹介されている。",
+            "JCFへの寄付でこのチームを指定できるかは未確認。"
+          ],
+          "deadline": null,
+          "evidence_ids": [],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": null
+        }
+      ],
+      "sns": [
+        "https://x.com/japanhpc",
+        "https://www.instagram.com/hpcjc/"
+      ],
+      "priority": "高"
+    },
+    {
+      "no": 19,
+      "id": "sparkle-oita",
+      "name": "Sparkle Oita Racing Team",
+      "aliases": [
+        "スパークルおおいた"
+      ],
+      "official_website": "https://sparkle-oita.jp/",
+      "region": "大分",
+      "summary": "公式ページの案内は2026年シーズンのまま。2027年度の募集は未確認。",
+      "programs": [
+        {
+          "id": "sparkle-club-2026",
+          "type": "fanclub",
+          "title": "2026年シーズン サポーターズクラブ",
+          "status": "past",
+          "verification": "verified_primary",
+          "beneficiary": "team",
+          "season": 2026,
+          "individual_eligible": "yes",
+          "plans": [
+            {
+              "name": "ゴールド会員",
+              "jpy": 50000,
+              "unit": "年額",
+              "note": null
+            },
+            {
+              "name": "シルバー会員",
+              "jpy": 15000,
+              "unit": "年額",
+              "note": null
+            },
+            {
+              "name": "ブルー会員",
+              "jpy": 3000,
+              "unit": "年額",
+              "note": "税込"
+            }
+          ],
+          "physical_rewards": "included",
+          "fund_use": null,
+          "official_url": "https://sparkle-oita.jp/club/",
+          "url_label": "公式のサポーターズクラブ案内を開く",
+          "notes": [
+            "会員期間は入会したシーズンの12月31日まで。2026年分は終了している。",
+            "全会員に会員カード、ステッカー、メールマガジン、グッズ割引。上位はフォトブック、レプリカジャージなど。",
+            "2027年度の案内は公式ページにまだない。前年の申込フォームを今年の受付と見なさない。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "sparkle-club"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01"
+        }
+      ],
+      "sns": [
+        "https://x.com/sparkle_oita",
+        "https://www.instagram.com/sparkle_oita/"
+      ],
+      "priority": "最優先"
+    },
+    {
+      "no": 20,
+      "id": "irc-cycling",
+      "name": "iRCタイヤサイクリングチーム",
+      "aliases": [
+        "チームユーラシア-iRCタイヤ",
+        "TEAM EURASIA - iRC TIRE"
+      ],
+      "official_website": "https://sunbrave.jp/",
+      "region": "埼玉・新潟ほか",
+      "summary": "2026シーズンは3区分の公式ファンクラブ(4,000円から)があった。月500円のnote会員は終了の告知あり。2027年の募集はまだ確認できていない。",
+      "programs": [
+        {
+          "id": "irc-note-membership",
+          "type": "digital_membership",
+          "title": "noteメンバーシップ「ファンクラブ応援プラン」",
+          "status": "ended",
+          "verification": "verified_primary",
+          "beneficiary": "team",
+          "season": 2026,
+          "individual_eligible": "yes",
+          "plans": [
+            {
+              "name": "ファンクラブ応援プラン",
+              "jpy": 500,
+              "unit": "月額",
+              "note": "税込"
+            }
+          ],
+          "physical_rewards": "digital_only",
+          "fund_use": null,
+          "official_url": "https://note.com/sunbrave/n/n09a5ee908554",
+          "url_label": "公式のお知らせ(note)を開く",
+          "notes": [
+            "2026年12月28日に「2027年からのチーム名変更とメンバーシップ終了のお知らせ」を公開。",
+            "noteに加入の入口が残っていても、新規の加入は勧めない。",
+            "2027年の新しい支援制度は未確認。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "irc-note-notice"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01"
+        },
+        {
+          "beneficiary": "team",
+          "season": 2026,
+          "individual_eligible": "yes",
+          "plans": [
+            {
+              "name": "シルバー",
+              "jpy": 4000,
+              "unit": "年額",
+              "note": "2026シーズン"
+            },
+            {
+              "name": "ゴールド",
+              "jpy": 10000,
+              "unit": "年額",
+              "note": "2026シーズン"
+            },
+            {
+              "name": "プラチナ",
+              "jpy": 30000,
+              "unit": "年額",
+              "note": "2026シーズン"
+            }
+          ],
+          "physical_rewards": "included",
+          "fund_use": "若手選手のベルギー遠征の助けになると記載",
+          "official_url": "https://note.com/sunbrave/n/n249c7a9e5acc",
+          "url_label": "公式noteの案内を開く",
+          "deadline": null,
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01",
+          "verification": "verified_primary",
+          "id": "irc-fanclub-2026",
+          "type": "fanclub",
+          "title": "公式ファンクラブ(2026シーズン)",
+          "status": "past",
+          "notes": [
+            "2026年3月に始まった2026シーズンのファンクラブ。有効期間は2026年12月末までで、自動更新はない。",
+            "特典はチームTシャツとイベント参加権。上位区分は名前の掲載、サイン入りジャージ。申し込みは公式LINEから。",
+            "2027年は新しいチーム名になる。2027シーズンの募集はまだ確認できていない。"
+          ],
+          "evidence_ids": [
+            "irc-fanclub-2026-note",
+            "irc-site-top"
+          ]
+        }
+      ],
+      "sns": [
+        "https://x.com/eurasia_irctire",
+        "https://www.instagram.com/teameurasia_irctire/",
+        "https://www.facebook.com/TeamEurasiaIRCtire",
+        "https://note.com/sunbrave"
+      ],
+      "priority": "最優先"
+    },
+    {
+      "no": 21,
+      "id": "enbarr-tokyo",
+      "name": "エンバー東京",
+      "aliases": [
+        "ENBARR TOKYO"
+      ],
+      "official_website": "https://www.enbarrtokyo.com/",
+      "region": "東京",
+      "summary": "2027年から参戦する新チーム。公式サイトで、金額を自分で決める1回限りの支援を受け付けている。返礼の品はないと明記されている。",
+      "programs": [
+        {
+          "id": "enbarr-support",
+          "type": "donation",
+          "title": "チームへのご支援",
+          "status": "open_undated",
+          "verification": "verified_primary",
+          "beneficiary": "team",
+          "season": null,
+          "individual_eligible": "yes",
+          "plans": [],
+          "physical_rewards": "none_explicit",
+          "fund_use": "選手の遠征費、チームの運営費など",
+          "official_url": "https://www.enbarrtokyo.com/%E3%83%81%E3%83%BC%E3%83%A0%E3%81%B8%E3%81%AE%E3%81%94%E6%94%AF%E6%8F%B4",
+          "url_label": "公式の支援案内を開く",
+          "notes": [
+            "金額は自由に決められる。支払いは1回限りで、自動の継続課金はないと書かれている(2027年1月1日に確認)。",
+            "支援に対する商品やサービスの提供はないと明記されている。",
+            "支払い後の返金は原則できない。寄附金控除の対象外。決済は外部のオンライン決済サービスを使う。",
+            "運営はエンバー東京株式会社。"
+          ],
+          "deadline": null,
+          "evidence_ids": [
+            "enbarr-support-page",
+            "enbarr-instagram"
+          ],
+          "extra_fee": null,
+          "progress": null,
+          "first_seen_at": "2027-01-01",
+          "last_verified_at": "2027-01-01"
+        }
+      ],
+      "sns": [
+        "https://www.instagram.com/enbarrtokyo/",
+        "https://x.com/enbarrtokyo",
+        "https://note.com/enbarr"
+      ],
+      "priority": "最優先"
     }
-   ],
-   "sns": [],
-   "priority": "最優先"
-  }
- ]
+  ]
 }

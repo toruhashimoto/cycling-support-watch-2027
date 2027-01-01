@@ -7,6 +7,19 @@
   "daily_end": "2027-12-31",
   "paid_api_enabled": false,
   "budget_jpy": 0,
-  "fetch": {"timeout_sec": 20, "max_bytes": 2000000, "delay_sec": 2, "user_agent": "support-watch-bot/1.0 (static site updater)"},
-  "issues_url": null
+  "fetch": {
+    "timeout_sec": 20,
+    "max_bytes": 2000000,
+    "delay_sec": 2,
+    "user_agent": "support-watch-bot/1.0 (static site updater)"
+  },
+  "issues_url": null,
+  "operator": {
+    "x_url": "https://x.com/spacevision",
+    "x_label": "X(@spacevision)",
+    "blog_url": "https://spacevision-blog.net/",
+    "blog_label": "運営者のブログ",
+    "contact_label": "お問い合わせ(AIアシスタントが受け付けます)",
+    "contact_email": "spacevision@muse.ai"
+  }
 }
