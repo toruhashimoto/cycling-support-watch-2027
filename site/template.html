@@ -135,10 +135,10 @@ h2::before{content:"";align-self:center;width:12px;height:1.1em;background:var(-
 .cp .post span{font-size:12px;font-weight:700;letter-spacing:.06em;background:var(--asphalt);padding:2px 10px 2px 0;line-height:1.3}
 .cp h3{font-size:16px;font-weight:900;margin-top:14px;padding-left:12px;border-left:4px solid var(--c,var(--off))}
 .cp p.note{padding-left:16px;margin-top:2px;min-height:3.2em}
-.bibs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;padding-left:12px}
-.bib{position:relative;flex:1 1 118px;max-width:100%;min-height:52px;background:var(--surface);border:2px solid var(--c,var(--line));border-left-width:6px;text-decoration:none;color:var(--ink);display:flex;align-items:center;padding:8px 10px}
+.bibs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px;padding-left:12px}
+.bib{position:relative;height:64px;overflow:hidden;background:var(--surface);border:2px solid var(--c,var(--line));border-left-width:6px;text-decoration:none;color:var(--ink);display:flex;align-items:center;padding:8px 10px}
 .bib b{font-family:var(--num);font-weight:900;font-size:36px;line-height:.95}
-.bib span{font-size:14px;line-height:1.3;font-weight:900;overflow-wrap:anywhere}
+.bib span{font-size:13px;line-height:1.3;font-weight:900;overflow-wrap:anywhere;text-wrap:balance;word-break:auto-phrase;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .bib:hover{background:var(--paint);color:var(--paint-ink);border-color:var(--asphalt)}
 .cp[data-k="open"]{--c:var(--open)} .cp[data-k="open"] .bib{background:var(--open-bg)}
 .cp[data-k="found"]{--c:var(--warn)} .cp[data-k="found"] .bib{background:var(--warn-bg)}
@@ -255,7 +255,7 @@ footer{background:var(--asphalt);color:#b6bcc4;padding:26px 0 44px;font-size:13p
   .cp .post span{background:none}
   .cp h3{margin-top:2px;padding-left:10px}
   .cp p.note{min-height:0;padding-left:14px}
-  .bibs{padding-left:0}
+  .bibs{padding-left:0;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
   table,tbody,tr,td{display:block;width:auto}
   thead{display:none}
   table{background:none;border:0}
@@ -480,7 +480,7 @@ function viewBeyond() {
   const groups = Object.keys(cat).map(k => [k, D.related.filter(r => r.category === k)]).filter(([, v]) => v.length);
   const ksu = D.teams.find(t => t.id === "kyoto-sangyo-univ");
   return `<section class="subhero tight"><p class="eyebrow">21チームの数には入れていません</p><h1 class="lead">Jプロツアー以外の支援</h1>
-    <p class="sub">Jプロツアー2027の21チームに入っていない国内チーム、若手の欧州遠征、競技連盟への寄付などです。21チームへの支援と混ぜないよう、別のページにしています。</p></section>
+    <p class="sub">Jプロツアー2027の21チームに入っていない国内チーム、若手の欧州遠征、競技連盟への寄付などです。国内チームは、UCIに登録しているロードレースのチームに限っています。21チームへの支援と混ぜないよう、別のページにしています。</p></section>
     ${groups.map(([k, v]) => `<section><h2>${cat[k]} <small>${v.length}件</small></h2>${v.sort((a, b) => c.indexOf(a.status) - c.indexOf(b.status)).map(r => programCard(r, {title: r.name})).join("")}</section>`).join("")}
     <section><h2>大学の部を支える</h2><div class="card"><h3>京都産業大学 自転車競技部 ${pill(ksu.status)}</h3><p style="margin-top:8px">${esc(ksu.summary)}</p><p style="margin-top:12px"><a class="btn in" href="#team-${esc(ksu.id)}">くわしく見る</a></p></div></section>
     <section><h2>まだ確かめていない手掛かり <small>${D.candidates.length}件</small></h2>
