@@ -519,6 +519,30 @@
    "fetched_at": "2027-01-01T15:45:00+09:00",
    "last_attempt_at": "2027-01-01T15:45:00+09:00",
    "last_success_at": "2027-01-01T15:45:00+09:00"
+  },
+  {
+   "id": "enbarr-support-page",
+   "url": "https://www.enbarrtokyo.com/%E3%83%81%E3%83%BC%E3%83%A0%E3%81%B8%E3%81%AE%E3%81%94%E6%94%AF%E6%8F%B4",
+   "title": "エンバー東京 チームへのご支援",
+   "summary": "金額自由、1回限り、返礼なし、使い道は遠征費と運営費、寄附金控除の対象外と記載。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T15:55:00+09:00",
+   "last_attempt_at": "2027-01-01T15:55:00+09:00",
+   "last_success_at": "2027-01-01T15:55:00+09:00"
+  },
+  {
+   "id": "enbarr-instagram",
+   "url": "https://www.instagram.com/enbarrtokyo/",
+   "title": "エンバー東京 公式Instagram",
+   "summary": "公式と明記。プロフィールのリンク集から公式ホームページ、X、Facebook、noteへつながることを確認。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T15:55:00+09:00",
+   "last_attempt_at": "2027-01-01T15:55:00+09:00",
+   "last_success_at": "2027-01-01T15:55:00+09:00"
   }
  ]
 }

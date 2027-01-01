@@ -253,7 +253,7 @@
      "official_url": null,
      "url_label": null,
      "notes": [
-      "公式ページにあるのはチーム紹介、メンバー、スケジュール、サプライヤーの表示。"
+      "公式サイトと公式Instagramのプロフィールを読んだが、個人向けの支援の案内は見つかっていない(2027年1月1日)。"
      ],
      "deadline": null,
      "evidence_ids": [
@@ -495,6 +495,7 @@
      "official_url": null,
      "url_label": null,
      "notes": [
+      "公式サイトと公式Instagramのプロフィールを読んだが、個人向けの支援の案内は見つかっていない(2027年1月1日)。",
       "PARTNERSのページがあるが、中身は未確認。"
      ],
      "deadline": null,
@@ -1118,8 +1119,8 @@
      "official_url": null,
      "url_label": null,
      "notes": [
-      "JCFへの寄付でこのチームを指定できるかは未確認。",
-      "チームの公式サイトは今回まだ確認していない。"
+      "公式サイトを読んだが、個人が申し込める制度は見つかっていない(2027年1月1日)。支援者として団体と企業が紹介されている。",
+      "JCFへの寄付でこのチームを指定できるかは未確認。"
      ],
      "deadline": null,
      "evidence_ids": [],
@@ -1300,39 +1301,46 @@
    "aliases": [
     "ENBARR TOKYO"
    ],
-   "official_website": null,
+   "official_website": "https://www.enbarrtokyo.com/",
    "region": "東京",
-   "summary": "2027年から参戦する新チーム。公式サイトと支援制度はまだ確認できていない。",
+   "summary": "2027年から参戦する新チーム。公式サイトで、金額を自分で決める1回限りの支援を受け付けている。返礼の品はないと明記されている。",
    "programs": [
     {
-     "id": "enbarr-none",
-     "type": "other",
-     "title": "個人向けの支援制度",
-     "status": "unknown",
-     "verification": "needs_review",
+     "id": "enbarr-support",
+     "type": "donation",
+     "title": "チームへのご支援",
+     "status": "open_undated",
+     "verification": "verified_primary",
      "beneficiary": "team",
      "season": null,
-     "individual_eligible": "unknown",
+     "individual_eligible": "yes",
      "plans": [],
-     "physical_rewards": "unknown",
-     "fund_use": null,
-     "official_url": null,
-     "url_label": null,
+     "physical_rewards": "none_explicit",
+     "fund_use": "選手の遠征費、チームの運営費など",
+     "official_url": "https://www.enbarrtokyo.com/%E3%83%81%E3%83%BC%E3%83%A0%E3%81%B8%E3%81%AE%E3%81%94%E6%94%AF%E6%8F%B4",
+     "url_label": "公式の支援案内を開く",
      "notes": [
-      "報道によると運営はエンバー東京株式会社(東京都青梅市)で、西村大輝氏が立ち上げた。",
-      "公式サイトと公式SNSは未確認。確認できるまでリンクを載せない。"
+      "金額は自由に決められる。支払いは1回限りで、自動の継続課金はないと書かれている(2027年1月1日に確認)。",
+      "支援に対する商品やサービスの提供はないと明記されている。",
+      "支払い後の返金は原則できない。寄附金控除の対象外。決済は外部のオンライン決済サービスを使う。",
+      "運営はエンバー東京株式会社。"
      ],
      "deadline": null,
      "evidence_ids": [
-      "funq-enbarr"
+      "enbarr-support-page",
+      "enbarr-instagram"
      ],
      "extra_fee": null,
      "progress": null,
      "first_seen_at": "2027-01-01",
-     "last_verified_at": null
+     "last_verified_at": "2027-01-01"
     }
    ],
-   "sns": [],
+   "sns": [
+    "https://www.instagram.com/enbarrtokyo/",
+    "https://x.com/enbarrtokyo",
+    "https://note.com/enbarr"
+   ],
    "priority": "最優先"
   }
  ]
