@@ -54,7 +54,10 @@ def bundle(today=None, root=None, settings=None):
     for t in teams:
         t["status"] = c.team_status(t)
     run = latest_run(root)
+    photos_file = c.ROOT / "site" / "photos.json"
+    photos = json.loads(photos_file.read_text(encoding="utf-8")) if photos_file.exists() else {}
     return {
+        "photos": photos,
         "settings": {k: settings[k] for k in ("site_title", "season", "season_opener", "daily_start", "daily_end", "issues_url")},
         "generated_at": c.now_jst().isoformat(timespec="seconds"),
         "teams": teams, "related": related,
@@ -85,5 +88,8 @@ if __name__ == "__main__":
     data = bundle()
     (out / "index.html").write_text(render(data), encoding="utf-8")
     (out / ".nojekyll").write_text("")
+    assets = c.ROOT / "site" / "assets"
+    if assets.exists():
+        shutil.copytree(assets, out / "assets", dirs_exist_ok=True)
     (out / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"dist/index.html を作成。{data['stats']['team_count']}チーム、制度{data['stats']['programs_total']}件")
