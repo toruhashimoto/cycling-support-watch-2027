@@ -447,6 +447,78 @@
    "fetched_at": "2027-01-01T15:24:00+09:00",
    "last_attempt_at": "2027-01-01T15:24:00+09:00",
    "last_success_at": "2027-01-01T15:24:00+09:00"
+  },
+  {
+   "id": "mammoth-newsletter-page",
+   "url": "https://cycleclub.jp/pages/stories",
+   "title": "CC.jp Stories(ニュースレター)",
+   "summary": "毎週末にメールで届くニュースレターの登録欄と、過去の号の一覧を確認。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T15:45:00+09:00",
+   "last_attempt_at": "2027-01-01T15:45:00+09:00",
+   "last_success_at": "2027-01-01T15:45:00+09:00"
+  },
+  {
+   "id": "vcfukuoka-microsponsor-news",
+   "url": "https://vc-fukuoka.com/news/261130_news/",
+   "title": "VC FUKUOKA 2027年 マイクロスポンサー募集！",
+   "summary": "企業、店舗、個人事業主を対象にしたスポンサー募集。金額は個別相談。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T15:45:00+09:00",
+   "last_attempt_at": "2027-01-01T15:45:00+09:00",
+   "last_success_at": "2027-01-01T15:45:00+09:00"
+  },
+  {
+   "id": "irc-fanclub-2026-note",
+   "url": "https://note.com/sunbrave/n/n249c7a9e5acc",
+   "title": "チームユーラシア - iRCタイヤ 公式ファンクラブ(2026シーズン)",
+   "summary": "3区分(4,000円、10,000円、30,000円)、特典、公式LINEからの申込、2026年12月末まで有効を確認。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T15:45:00+09:00",
+   "last_attempt_at": "2027-01-01T15:45:00+09:00",
+   "last_success_at": "2027-01-01T15:45:00+09:00"
+  },
+  {
+   "id": "irc-site-top",
+   "url": "https://sunbrave.jp/",
+   "title": "チームユーラシア - iRCタイヤ 公式サイト",
+   "summary": "2026年3月10日のお知らせでファンクラブ募集開始を告知。ファンクラブ会員の名前の掲載欄がある。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T15:45:00+09:00",
+   "last_attempt_at": "2027-01-01T15:45:00+09:00",
+   "last_success_at": "2027-01-01T15:45:00+09:00"
+  },
+  {
+   "id": "avenir-x",
+   "url": "https://x.com/AvenirYY",
+   "title": "アヴニールサイクリング山梨 公式X",
+   "summary": "2026年7月31日の合宿支援のお願い(ほしい物リスト)の投稿を確認。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T15:45:00+09:00",
+   "last_attempt_at": "2027-01-01T15:45:00+09:00",
+   "last_success_at": "2027-01-01T15:45:00+09:00"
+  },
+  {
+   "id": "velolien-top",
+   "url": "https://www.velolien.co.jp/",
+   "title": "ヴェロリアン愛媛 公式サイト",
+   "summary": "FANCLUB欄に公式LINEの登録案内。メニューにヴェロサポ(公式ショップ)へのリンク。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T15:45:00+09:00",
+   "last_attempt_at": "2027-01-01T15:45:00+09:00",
+   "last_success_at": "2027-01-01T15:45:00+09:00"
   }
  ]
 }

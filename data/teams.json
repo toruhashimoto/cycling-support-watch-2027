@@ -208,8 +208,8 @@
      "official_url": null,
      "url_label": null,
      "notes": [
-      "公式トップにあるのは企業パートナー一覧、オンラインショップ、アーカイブへのリンク。",
-      "見当たらないことは、制度がないことの証明ではない。"
+      "公式サイト(メニュー、ページ下部まで)と公式Xの投稿を探したが、ファンクラブや寄付の案内は見つかっていない(2027年1月1日)。",
+      "公式サイトには選手の「お気に入り登録」の機能と、オンラインショップがある。"
      ],
      "deadline": null,
      "evidence_ids": [
@@ -280,7 +280,7 @@
    ],
    "official_website": "https://cycleclub.jp/pages/mammoth",
    "region": "群馬",
-   "summary": "公式ページを今回は読み取れなかった。協賛の問い合わせ受付があるという引継ぎ情報は未確認のまま。",
+   "summary": "協賛は運営母体のCC.jpへ問い合わせる形。毎週末に届く無料のニュースレターがある。個人向けの会員制度や金額は書かれていない。",
    "programs": [
     {
      "id": "mammoth-sponsorship",
@@ -308,6 +308,33 @@
      "progress": null,
      "first_seen_at": "2027-01-01",
      "last_verified_at": null
+    },
+    {
+     "beneficiary": "team",
+     "season": null,
+     "individual_eligible": "yes",
+     "plans": [],
+     "physical_rewards": "none_explicit",
+     "fund_use": null,
+     "official_url": "https://cycleclub.jp/pages/stories",
+     "url_label": "公式の登録ページを開く",
+     "deadline": null,
+     "extra_fee": null,
+     "progress": null,
+     "first_seen_at": "2027-01-01",
+     "last_verified_at": "2027-01-01",
+     "verification": "verified_primary",
+     "type": "follow",
+     "status": "open_undated",
+     "id": "mammoth-newsletter",
+     "title": "CC.jp NEWSLETTER(毎週末配信)",
+     "notes": [
+      "運営母体CC.jpのニュースレター。毎週末、最新号がメールで届くと書かれている(2027年1月1日に確認)。",
+      "チームのレース報告やキッズスクールの報告が載っている。メールアドレスの登録欄がある。"
+     ],
+     "evidence_ids": [
+      "mammoth-newsletter-page"
+     ]
     }
    ],
    "sns": [],
@@ -409,6 +436,34 @@
      "progress": null,
      "first_seen_at": "2027-01-01",
      "last_verified_at": "2027-01-01"
+    },
+    {
+     "beneficiary": "team",
+     "season": 2027,
+     "individual_eligible": "unknown",
+     "plans": [],
+     "physical_rewards": "unknown",
+     "fund_use": null,
+     "official_url": "https://vc-fukuoka.com/news/261130_news/",
+     "url_label": "公式のお知らせを開く",
+     "deadline": null,
+     "extra_fee": null,
+     "progress": null,
+     "first_seen_at": "2027-01-01",
+     "last_verified_at": "2027-01-01",
+     "verification": "verified_primary",
+     "id": "vcfukuoka-microsponsor",
+     "type": "sponsorship",
+     "title": "2027年 マイクロスポンサー",
+     "status": "inquiry_only",
+     "notes": [
+      "2026年11月30日のお知らせ。2027年シーズンの活動を応援する企業、店舗、個人事業主を募集している。",
+      "金額は決まっておらず、予算や要望に応じて個別に相談する形。",
+      "事業をしていない個人が対象かは書かれていない。"
+     ],
+     "evidence_ids": [
+      "vcfukuoka-microsponsor-news"
+     ]
     }
    ],
    "sns": [],
@@ -715,7 +770,7 @@
    "aliases": [],
    "official_website": "https://avenir-cycling.jp/",
    "region": "山梨",
-   "summary": "公式サイトのトップに、個人が支援する制度の案内は見当たらなかった。",
+   "summary": "2026年夏に、公式Xで合宿への支援(物品を贈る形)を呼びかけた。今の募集と、会員制度は確認できていない。",
    "programs": [
     {
      "id": "avenir-none",
@@ -742,6 +797,33 @@
      "progress": null,
      "first_seen_at": "2027-01-01",
      "last_verified_at": null
+    },
+    {
+     "beneficiary": "team",
+     "season": 2026,
+     "individual_eligible": "yes",
+     "plans": [],
+     "physical_rewards": "unknown",
+     "fund_use": null,
+     "official_url": "https://x.com/AvenirYY",
+     "url_label": "公式Xを開く",
+     "deadline": null,
+     "extra_fee": null,
+     "progress": null,
+     "first_seen_at": "2027-01-01",
+     "last_verified_at": "2027-01-01",
+     "verification": "verified_primary",
+     "id": "avenir-camp-2026",
+     "type": "purchase_support",
+     "title": "合宿への支援のお願い(2026年夏)",
+     "status": "past",
+     "notes": [
+      "2026年7月31日に公式Xで「アヴニール合宿 ご支援のお願い」を投稿。通販サイトの「ほしい物リスト」から物品を贈る形だった。",
+      "今の募集があるかは確認できていない。公式サイトには支援の案内がない。"
+     ],
+     "evidence_ids": [
+      "avenir-x"
+     ]
     }
    ],
    "sns": [
@@ -815,6 +897,32 @@
      "progress": null,
      "first_seen_at": "2027-01-01",
      "last_verified_at": "2027-01-01"
+    },
+    {
+     "beneficiary": "team",
+     "season": null,
+     "individual_eligible": "yes",
+     "plans": [],
+     "physical_rewards": "none_explicit",
+     "fund_use": null,
+     "official_url": "https://www.velolien.co.jp/",
+     "url_label": "公式サイトを開く",
+     "deadline": null,
+     "extra_fee": null,
+     "progress": null,
+     "first_seen_at": "2027-01-01",
+     "last_verified_at": "2027-01-01",
+     "verification": "verified_primary",
+     "type": "follow",
+     "status": "open_undated",
+     "id": "velolien-line",
+     "title": "公式LINE",
+     "notes": [
+      "公式サイトの「FANCLUB」欄で、公式LINEへの登録を案内している(2027年1月1日に確認)。登録は無料。"
+     ],
+     "evidence_ids": [
+      "velolien-top"
+     ]
     }
    ],
    "sns": [],
@@ -896,7 +1004,7 @@
    "aliases": [],
    "official_website": "https://next-cycling.com/",
    "region": "未確認",
-   "summary": "公式サイトは概要しか読み取れず、支援制度の有無は未確認。",
+   "summary": "公式サイトと公式Xを読んだが、個人向けの支援の案内は見つかっていない。",
    "programs": [
     {
      "id": "nts-none",
@@ -913,8 +1021,8 @@
      "official_url": null,
      "url_label": null,
      "notes": [
-      "公式サイトから読み取れたのは、若手育成と社会貢献を軸に活動するという概要だけ。",
-      "前身のチームの制度を、このチームの制度として扱わない。"
+      "公式サイトをブラウザで読めた(2027年1月1日)。メニューは理念、選手、レース、ニュース、パートナー、問い合わせで、個人向けの支援の案内はない。",
+      "公式Xの投稿を支援に関する言葉で探したが、該当する投稿はなかった。"
      ],
      "deadline": null,
      "evidence_ids": [
@@ -926,7 +1034,10 @@
      "last_verified_at": null
     }
    ],
-   "sns": [],
+   "sns": [
+    "https://x.com/NextTestSet",
+    "https://www.instagram.com/next.testset"
+   ],
    "priority": "最優先"
   },
   {
@@ -1093,7 +1204,7 @@
    ],
    "official_website": "https://sunbrave.jp/",
    "region": "埼玉・新潟ほか",
-   "summary": "noteの月額メンバーシップ(500円)は終了が告知された。2027年の新しい制度は未確認。",
+   "summary": "2026シーズンは3区分の公式ファンクラブ(4,000円から)があった。月500円のnote会員は終了の告知あり。2027年の募集はまだ確認できていない。",
    "programs": [
     {
      "id": "irc-note-membership",
@@ -1129,6 +1240,54 @@
      "progress": null,
      "first_seen_at": "2027-01-01",
      "last_verified_at": "2027-01-01"
+    },
+    {
+     "beneficiary": "team",
+     "season": 2026,
+     "individual_eligible": "yes",
+     "plans": [
+      {
+       "name": "シルバー",
+       "jpy": 4000,
+       "unit": "年額",
+       "note": "2026シーズン"
+      },
+      {
+       "name": "ゴールド",
+       "jpy": 10000,
+       "unit": "年額",
+       "note": "2026シーズン"
+      },
+      {
+       "name": "プラチナ",
+       "jpy": 30000,
+       "unit": "年額",
+       "note": "2026シーズン"
+      }
+     ],
+     "physical_rewards": "included",
+     "fund_use": "若手選手のベルギー遠征の助けになると記載",
+     "official_url": "https://note.com/sunbrave/n/n249c7a9e5acc",
+     "url_label": "公式noteの案内を開く",
+     "deadline": null,
+     "extra_fee": null,
+     "progress": null,
+     "first_seen_at": "2027-01-01",
+     "last_verified_at": "2027-01-01",
+     "verification": "verified_primary",
+     "id": "irc-fanclub-2026",
+     "type": "fanclub",
+     "title": "公式ファンクラブ(2026シーズン)",
+     "status": "past",
+     "notes": [
+      "2026年3月に始まった2026シーズンのファンクラブ。有効期間は2026年12月末までで、自動更新はない。",
+      "特典はチームTシャツとイベント参加権。上位区分は名前の掲載、サイン入りジャージ。申し込みは公式LINEから。",
+      "2027年は新しいチーム名になる。2027シーズンの募集はまだ確認できていない。"
+     ],
+     "evidence_ids": [
+      "irc-fanclub-2026-note",
+      "irc-site-top"
+     ]
     }
    ],
    "sns": [],
