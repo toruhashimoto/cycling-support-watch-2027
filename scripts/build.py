@@ -58,7 +58,7 @@ def bundle(today=None, root=None, settings=None):
     photos = json.loads(photos_file.read_text(encoding="utf-8")) if photos_file.exists() else {}
     return {
         "photos": photos,
-        "settings": {k: settings[k] for k in ("site_title", "season", "season_opener", "daily_start", "daily_end", "issues_url")},
+        "settings": {k: settings.get(k) for k in ("site_title", "season", "season_opener", "daily_start", "daily_end", "issues_url", "operator")},
         "generated_at": c.now_jst().isoformat(timespec="seconds"),
         "teams": teams, "related": related,
         "evidence": c.load("evidence.json", root)["items"],
