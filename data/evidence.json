@@ -435,6 +435,18 @@
    "fetched_at": "2027-01-01T15:05:00+09:00",
    "last_attempt_at": "2027-01-01T15:05:00+09:00",
    "last_success_at": "2027-01-01T15:05:00+09:00"
+  },
+  {
+   "id": "igname-note-page",
+   "url": "https://note.com/wise_turtle9684",
+   "title": "Inside Igname(イナーメ信濃山形の公式note)",
+   "summary": "チーム公式のブログと明記。無料で読める記事が続いている。有料会員の表示なし。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-01T15:20:00+09:00",
+   "last_attempt_at": "2027-01-01T15:20:00+09:00",
+   "last_success_at": "2027-01-01T15:20:00+09:00"
   }
  ]
 }

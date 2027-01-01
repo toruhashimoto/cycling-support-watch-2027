@@ -150,6 +150,33 @@
      "deadline_label": "第1締切",
      "deadline_final": false,
      "deadline_note": "特典グッズを全種類受け取れる期限です。入会の最終締切は5月7日(RED会員は7月30日)。"
+    },
+    {
+     "type": "follow",
+     "status": "open_undated",
+     "verification": "verified_primary",
+     "beneficiary": "team",
+     "season": null,
+     "individual_eligible": "yes",
+     "plans": [],
+     "physical_rewards": "none_explicit",
+     "fund_use": null,
+     "deadline": null,
+     "extra_fee": null,
+     "progress": null,
+     "first_seen_at": "2027-01-01",
+     "last_verified_at": "2027-01-01",
+     "id": "blitzen-mail",
+     "title": "無料メール会員",
+     "official_url": "https://www.blitzen.co.jp/fanclub/",
+     "url_label": "公式のファンクラブ案内を開く",
+     "notes": [
+      "ファンクラブの案内ページに、無料メール会員の申し込みへの入口がある(2027年1月1日に確認)。",
+      "何が届くかは、このページには書かれていない。"
+     ],
+     "evidence_ids": [
+      "blitzen-fanclub-page"
+     ]
     }
    ],
    "sns": [],
@@ -575,7 +602,7 @@
    "programs": [
     {
      "id": "inagi-mail",
-     "type": "other",
+     "type": "follow",
      "title": "メールマガジン登録",
      "status": "open_undated",
      "verification": "verified_primary",
@@ -595,8 +622,8 @@
      "official_url": "https://inagifiets.wixsite.com/fietsgroen",
      "url_label": "公式サイトを開く",
      "notes": [
-      "金銭的な支援の制度ではない。",
-      "スポンサーのページがあるが、個人向けかどうかは未確認。"
+      "公式サイトでメールマガジンの登録を受け付けている(2027年1月1日に確認)。",
+      "お金の支援の制度ではない。スポンサーのページがあるが、個人向けかどうかは未確認。"
      ],
      "deadline": null,
      "evidence_ids": [
@@ -827,6 +854,33 @@
      "progress": null,
      "first_seen_at": "2027-01-01",
      "last_verified_at": null
+    },
+    {
+     "type": "follow",
+     "status": "open_undated",
+     "verification": "verified_primary",
+     "beneficiary": "team",
+     "season": null,
+     "individual_eligible": "yes",
+     "plans": [],
+     "physical_rewards": "none_explicit",
+     "fund_use": null,
+     "deadline": null,
+     "extra_fee": null,
+     "progress": null,
+     "first_seen_at": "2027-01-01",
+     "last_verified_at": "2027-01-01",
+     "id": "igname-note",
+     "title": "公式note「Inside Igname」",
+     "official_url": "https://note.com/wise_turtle9684",
+     "url_label": "公式noteを開く",
+     "notes": [
+      "チーム公式のブログ。選手紹介、活動報告、サプライヤー紹介を無料で読める(2027年1月1日に確認)。",
+      "有料の会員や有料記事の表示はなかった。"
+     ],
+     "evidence_ids": [
+      "igname-note-page"
+     ]
     }
    ],
    "sns": [

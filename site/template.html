@@ -305,7 +305,8 @@ const STATUS = {
   inquiry_only: "問い合わせ", conflicting: "情報が食い違う", past: "過去の実績のみ", ended: "終了", unknown: "未確認"
 };
 const TYPE = {fanclub: "ファンクラブ", sponsorship: "協賛・スポンサー", donation: "寄付", crowdfunding: "クラウドファンディング",
-  purchase_support: "商品を買って応援", digital_membership: "デジタル会員", related_support: "関連する支援", other: "その他"};
+  purchase_support: "商品を買って応援", digital_membership: "デジタル会員", related_support: "関連する支援", follow: "無料で読む・受け取る", other: "その他"};
+const SOFT = new Set(["other", "follow"]); // お金の支援として数えない種類
 const PHYS = {none_explicit: "返礼なしと明記", digital_only: "デジタル特典のみ", optional: "物品なしを選べる", included: "物品が付く", unknown: "物品の有無は不明"};
 const VERIF = {verified_primary: "公式ページで確認", reported_secondary: "報道で確認", candidate: "手掛かりのみ", handoff_unverified: "引継ぎ情報・未確認", needs_review: "確認が足りない"};
 const ACCESS = {ok: "取得できた", partial: "一部だけ取得", failed: "取得に失敗", pending: "未取得"};
@@ -313,7 +314,7 @@ const EV = Object.fromEntries(D.evidence.map(e => [e.id, e]));
 const pill = s => `<span class="pill" data-s="${esc(s)}">${esc(STATUS[s] || s)}</span>`;
 const paid = p => p.plans.filter(x => typeof x.jpy === "number" && x.jpy > 0).map(x => x.jpy);
 const range = p => { const v = paid(p); if (!v.length) return ""; const a = Math.min(...v), b = Math.max(...v); return a === b ? yen(a) : `${a.toLocaleString("ja-JP")}〜${b.toLocaleString("ja-JP")}円`; };
-const mainProg = t => { const ps = t.programs.filter(p => p.type !== "other"); return (ps.length ? ps : t.programs).find(p => p.status === t.status) || t.programs[0]; };
+const mainProg = t => { const ps = t.programs.filter(p => !SOFT.has(p.type)); return (ps.length ? ps : t.programs).find(p => p.status === t.status) || t.programs[0]; };
 
 // ---- 制度1件の表示 ----
 function programCard(p, opt = {}) {
@@ -348,9 +349,10 @@ const groupOf = st => GROUPS.find(g => g.s.includes(st)) || GROUPS[0];
 
 function viewTop() {
   const s = D.stats, d = daysTo(D.settings.season_opener), ph = D.photos || {};
-  const open = [...D.teams.flatMap(t => t.programs.filter(p => p.status.startsWith("open") && p.type !== "other").map(p => ({p, who: t.name, href: "#team-" + t.id}))),
+  const open = [...D.teams.flatMap(t => t.programs.filter(p => p.status.startsWith("open") && !SOFT.has(p.type)).map(p => ({p, who: t.name, href: "#team-" + t.id}))),
                 ...D.related.filter(r => r.status.startsWith("open")).map(r => ({p: r, who: r.name, href: "#beyond"}))]
     .sort((a, b) => (a.p.deadline || "9999").localeCompare(b.p.deadline || "9999"));
+  const follow = [...D.teams.flatMap(t => t.programs.filter(p => p.type === "follow").map(p => ({p, who: t.name, href: "#team-" + t.id}))), ...D.related.filter(r => r.type === "follow").map(r => ({p: r, who: r.name, href: "#beyond"}))];
   const nowCards = open.map(({p, who, href}) => {
     const left = p.deadline ? daysTo(p.deadline) : null, last = left !== null && left >= 0 && left <= 7;
     const pct = p.progress ? Math.round(p.progress.raised / p.progress.goal * 100) : 0;
@@ -384,6 +386,9 @@ function viewTop() {
     <p class="note" style="margin-top:18px">これはチームの順位ではなく、このサイトの調査がどこまで進んだかの図です。札を押すとチームの詳細が開きます。</p></section>
   <section class="priceband"><h2>いくらから支えられるか <small>金額が公表されている制度</small></h2>${priceChart()}</section>
   ${band}
+  ${follow.length ? `<section id="follow"><h2>お金をかけずに応援する <small>メールマガジン、活動報告など ${follow.length}件</small></h2>
+    <p class="note">読むこと、受け取ることも応援になります。無料で登録や購読ができると公式ページで確かめたものだけを載せています。支援の集計には入れていません。</p>
+    <div class="cols">${follow.map(({p, who, href}) => `<div class="col"><p class="kind">${esc(who)}</p><h3>${esc(p.title)}</h3><p style="font-size:14px;margin-top:6px">${esc(p.notes[0] || "")}</p><p style="margin-top:10px;display:flex;gap:8px 14px;flex-wrap:wrap;align-items:center">${p.official_url ? ext(p.official_url, p.url_label || "公式ページを開く") : ""}<a href="${esc(href)}">チームの詳細</a></p></div>`).join("")}</div></section>` : ""}
   <section id="teams"><h2>チーム一覧</h2>
     <div class="filters">
       <input type="search" id="q" placeholder="チーム名や地域で探す" aria-label="チーム名や地域で探す">
@@ -451,7 +456,7 @@ function drawList() {
     const p = mainProg(t), pr = t.programs.map(range).filter(Boolean)[0];
     return `<tr data-k="${t.status === "ended" ? "stop" : groupOf(t.status).k}"><td class="no" aria-hidden="true"></td>
       <td><a class="name" href="#team-${esc(t.id)}">${esc(t.name)}</a><div class="note">${esc(t.region)}</div><div style="font-size:13.5px;margin-top:4px;max-width:30em">${esc(t.summary)}</div></td>
-      <td data-l="状態"><div class="stack">${(t.programs.some(x => x.type !== "other") ? [...new Set(t.programs.filter(x => x.type !== "other").map(x => x.status))] : [t.status]).map(pill).join("")}</div></td>
+      <td data-l="状態"><div class="stack">${(t.programs.some(x => !SOFT.has(x.type)) ? [...new Set(t.programs.filter(x => !SOFT.has(x.type)).map(x => x.status))] : [t.status]).map(pill).join("")}</div></td>
       <td data-l="金額">${pr ? `<span class="prices">${esc(pr)}</span>` : `<span class="note">公表なし</span>`}</td>
       <td data-l="物品"><span class="tag">${esc(PHYS[p.physical_rewards])}</span></td>
       <td data-l="公式の窓口"><div class="stack">${p.official_url ? ext(p.official_url, p.url_label || "公式ページを開く") : t.official_website ? ext(t.official_website, "公式サイトを開く") : '<span class="note">公式サイトは未確認</span>'}<a href="#team-${esc(t.id)}">このサイトの詳細</a></div></td></tr>`;
@@ -491,7 +496,7 @@ const c = ["open_2027", "open_undated", "upcoming", "listed_undated", "inquiry_o
 
 // ---- グッズ不要派 ----
 function viewNoGoods() {
-  const all = [...D.teams.flatMap(t => t.programs.filter(p => p.type !== "other").map(p => ({p, who: t.name, href: "#team-" + t.id}))), ...D.related.map(r => ({p: r, who: r.name, href: "#beyond"}))];
+  const all = [...D.teams.flatMap(t => t.programs.filter(p => !SOFT.has(p.type)).map(p => ({p, who: t.name, href: "#team-" + t.id}))), ...D.related.map(r => ({p: r, who: r.name, href: "#beyond"}))];
   const live = x => !["past", "ended"].includes(x.p.status);
   const cols = [["none_explicit", "返礼なしと公式に明記", "公式ページに「返礼なし」とはっきり書いてある制度。"], ["digital_only", "デジタル特典のみ", "特典の一覧を全部確かめて、物品がなかった制度。"], ["optional", "物品なしを選べる", "物品の付かない区分や、寄付だけの方法を選べる制度。"], ["included", "物品が付く", "どの区分にも物品が付く制度。辞退できるかは各公式で確認。"], ["unknown", "物品の有無は不明", "公式ページからは判断できなかった制度。"]];
   const item = x => `<li><a href="${esc(x.href)}">${esc(x.who)}</a><br><span class="note">${esc(TYPE[x.p.type])}${range(x.p) ? "・" + esc(range(x.p)) : ""}</span> ${pill(x.p.status)}${x.p.fund_use ? `<br><span class="note">使い道: ${esc(x.p.fund_use)}</span>` : ""}</li>`;
