@@ -327,7 +327,7 @@ function programCard(p, opt = {}) {
     <p style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px"><span class="tag">${esc(TYPE[p.type])}</span><span class="tag">${esc(PHYS[p.physical_rewards])}</span><span class="tag${p.verification === "verified_primary" ? "" : " warn"}">${esc(VERIF[p.verification])}</span>${p.individual_eligible === "yes" ? '<span class="tag">個人が申し込める</span>' : p.individual_eligible === "unknown" ? '<span class="tag warn">個人が対象かは不明</span>' : ""}</p>
     ${plans}${pr}
     <dl class="facts">
-      ${p.deadline ? `<dt>${esc(p.deadline_label || "直近の締切")}</dt><dd>${esc(jdate(p.deadline))}${p.deadline_final ? "(過ぎると申し込めません)" : ""}${p.deadline_note ? "。" + esc(p.deadline_note) : ""}</dd>` : ""}
+      ${p.deadline ? `<dt>${esc(p.deadline_label || "直近の締切")}</dt><dd>${esc(jdate(p.deadline))}${daysTo(p.deadline) < 0 ? "(過ぎました)" : ""}${p.deadline_final ? "(過ぎると申し込めません)" : ""}${p.deadline_note ? "。" + esc(p.deadline_note) : ""}</dd>` : ""}
       ${p.extra_fee ? `<dt>手数料</dt><dd>${esc(p.extra_fee)}</dd>` : ""}
       ${p.fund_use ? `<dt>お金の使い道</dt><dd>${esc(p.fund_use)}</dd>` : ""}
       <dt>確認した日</dt><dd>${p.last_verified_at ? esc(jdate(p.last_verified_at)) : "まだ確認できていない"}</dd>
@@ -351,6 +351,7 @@ function viewTop() {
   const s = D.stats, d = daysTo(D.settings.season_opener), ph = D.photos || {};
   const open = [...D.teams.flatMap(t => t.programs.filter(p => p.status.startsWith("open") && !SOFT.has(p.type)).map(p => ({p, who: t.name, href: "#team-" + t.id}))),
                 ...D.related.filter(r => r.status.startsWith("open")).map(r => ({p: r, who: r.name, href: "#beyond"}))]
+    .filter(({p}) => !(p.deadline_final && daysTo(p.deadline) < 0))
     .sort((a, b) => (a.p.deadline || "9999").localeCompare(b.p.deadline || "9999"));
   const follow = [...D.teams.flatMap(t => t.programs.filter(p => p.type === "follow").map(p => ({p, who: t.name, href: "#team-" + t.id}))), ...D.related.filter(r => r.type === "follow").map(r => ({p: r, who: r.name, href: "#beyond"}))];
   const nowCards = open.map(({p, who, href}) => {
@@ -358,7 +359,7 @@ function viewTop() {
     const pct = p.progress ? Math.round(p.progress.raised / p.progress.goal * 100) : 0;
     const pr = p.progress ? `<div class="bar" role="img" aria-label="目標の${pct}%"><i style="width:${Math.min(100, pct)}%"></i></div><p class="when">${esc(yen(p.progress.raised))} ／ 目標 ${esc(yen(p.progress.goal))}(${pct}%、${esc(jdate(p.progress.as_of))}時点)</p>` : "";
     const dl = p.deadline_label || "締切";
-    const due = p.deadline ? (left >= 0 ? `<p class="due">${left}<small>日で${esc(dl)}</small></p><p class="when">${esc(jdate(p.deadline))}${p.deadline_final ? "。過ぎると申し込めません" : ""}</p>${p.deadline_note ? `<p class="dnote">${esc(p.deadline_note)}</p>` : ""}` : `<p class="due word">締切を過ぎた</p><p class="when">${esc(jdate(p.deadline))}</p>`)
+    const due = p.deadline ? (left >= 0 ? `<p class="due">${left}<small>日で${esc(dl)}</small></p><p class="when">${esc(jdate(p.deadline))}${p.deadline_final ? "。過ぎると申し込めません" : ""}</p>${p.deadline_note ? `<p class="dnote">${esc(p.deadline_note)}</p>` : ""}` : (p.deadline_final ? `<p class="due word">締切を過ぎた</p><p class="when">${esc(jdate(p.deadline))}</p>` : `<p class="due word">受付中</p><p class="when">${esc(dl)}(${esc(jdate(p.deadline))})は過ぎました。募集が続いているかは公式で確認を</p>`))
       : `<p class="due word">${p.status === "open_undated" ? "いつでも" : "締切の記載なし"}</p><p class="when">${p.status === "open_undated" ? "通年で受付" : "2027年の募集"}</p>`;
     return `<a class="nowcard${last ? " last" : ""}" href="${esc(href)}">${last ? `<i class="flamme" aria-hidden="true"></i><p class="soon">${esc(p.deadline_label || "締切")}まぢか</p>` : ""}<p class="kind">${esc(TYPE[p.type])}・${esc(PHYS[p.physical_rewards])}</p><h3>${esc(who)}</h3>
       ${due}${range(p) ? `<p class="prices">${esc(range(p))}</p>` : `<p class="when">金額は自分で決める</p>`}${pr}<p class="go">くわしく見る →</p></a>`;
