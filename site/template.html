@@ -324,12 +324,13 @@ function programCard(p, opt = {}) {
   return `<div class="card" id="p-${esc(p.id)}">
     <h3>${opt.title ? esc(opt.title) : esc(p.title)} ${pill(p.status)}</h3>
     ${opt.title ? `<p style="margin-top:4px">${esc(p.title)}</p>` : ""}
-    <p style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px"><span class="tag">${esc(TYPE[p.type])}</span><span class="tag">${esc(PHYS[p.physical_rewards])}</span><span class="tag${p.verification === "verified_primary" ? "" : " warn"}">${esc(VERIF[p.verification])}</span>${p.individual_eligible === "yes" ? '<span class="tag">個人が申し込める</span>' : p.individual_eligible === "unknown" ? '<span class="tag warn">個人が対象かは不明</span>' : ""}</p>
+    <p style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px"><span class="tag">${esc(TYPE[p.type])}</span><span class="tag">${esc(PHYS[p.physical_rewards])}</span>${p.tax_note ? '<span class="tag">寄附金控除の案内あり</span>' : ""}<span class="tag${p.verification === "verified_primary" ? "" : " warn"}">${esc(VERIF[p.verification])}</span>${p.individual_eligible === "yes" ? '<span class="tag">個人が申し込める</span>' : p.individual_eligible === "unknown" ? '<span class="tag warn">個人が対象かは不明</span>' : ""}</p>
     ${plans}${pr}
     <dl class="facts">
       ${p.deadline ? `<dt>${esc(p.deadline_label || "直近の締切")}</dt><dd>${esc(jdate(p.deadline))}${daysTo(p.deadline) < 0 ? "(過ぎました)" : ""}${p.deadline_final ? "(過ぎると申し込めません)" : ""}${p.deadline_note ? "。" + esc(p.deadline_note) : ""}</dd>` : ""}
       ${p.extra_fee ? `<dt>手数料</dt><dd>${esc(p.extra_fee)}</dd>` : ""}
       ${p.fund_use ? `<dt>お金の使い道</dt><dd>${esc(p.fund_use)}</dd>` : ""}
+      ${p.tax_note ? `<dt>税の扱い</dt><dd>${esc(p.tax_note)}</dd>` : ""}
       <dt>確認した日</dt><dd>${p.last_verified_at ? esc(jdate(p.last_verified_at)) : "まだ確認できていない"}</dd>
     </dl>
     ${p.notes.length ? `<ul class="notes">${p.notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}

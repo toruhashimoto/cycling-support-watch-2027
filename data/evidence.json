@@ -381,7 +381,7 @@
    "id": "jcf-donation-page",
    "url": "https://jcf.or.jp/donation/",
    "title": "JCF 寄附のお願い",
-   "summary": "寄附の種類、1口の金額、使途、申込方法を確認。",
+   "summary": "寄附の種類、1口の金額、使途、申込方法、税の扱い(所得税法第78条の寄附金控除)を確認。",
    "access": "ok",
    "official": true,
    "published_at": null,
