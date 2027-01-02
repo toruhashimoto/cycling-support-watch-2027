@@ -556,6 +556,18 @@
    "fetched_at": "2027-01-01T14:31:00+09:00",
    "last_attempt_at": "2027-01-02T11:44:02+09:00",
    "last_success_at": "2027-01-02T11:44:02+09:00"
+  },
+  {
+   "id": "ksu-bokin-tax-page",
+   "url": "https://www.kyoto-su.ac.jp/bokin/bokin_yugu/",
+   "title": "京都産業大学 税法上の優遇措置について",
+   "summary": "個人の寄付は寄付金控除の対象。税額控除と所得控除の選択、領収書と証明書の送付、住民税の扱いを確認。",
+   "access": "ok",
+   "official": true,
+   "published_at": null,
+   "fetched_at": "2027-01-02T22:12:00+09:00",
+   "last_attempt_at": "2027-01-02T22:12:00+09:00",
+   "last_success_at": "2027-01-02T22:12:00+09:00"
   }
  ]
 }
