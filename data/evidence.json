@@ -20,8 +20,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "blitzen-fanclub-page",
@@ -32,8 +32,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "kinan-top",
@@ -44,8 +44,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "shimano-top",
@@ -56,7 +56,7 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "mammoth-page",
@@ -67,8 +67,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T14:31:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "yowapeda-top",
@@ -79,8 +79,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "cw-rta-2027",
@@ -101,8 +101,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "vcfukuoka-form",
@@ -113,8 +113,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "cyclers-top",
@@ -125,8 +125,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "enshare-sc",
@@ -137,8 +137,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "enshare-hassaku",
@@ -149,8 +149,8 @@
    "official": true,
    "published_at": "2026-01-22",
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "cielbleu-aoto-page",
@@ -161,8 +161,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "cielbleu-sponsor-page",
@@ -173,8 +173,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "inagi-top",
@@ -185,8 +185,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "levante-sc",
@@ -197,7 +197,7 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T14:31:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
    "last_success_at": "2027-01-01T14:31:00+09:00"
   },
   {
@@ -209,8 +209,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T14:31:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "avenir-top",
@@ -221,8 +221,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "velolien-shop",
@@ -233,8 +233,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "velolien-news921",
@@ -245,8 +245,8 @@
    "official": true,
    "published_at": "2026-10-15",
    "fetched_at": "2027-01-01T14:31:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "igname-teams",
@@ -257,8 +257,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "nts-top",
@@ -269,7 +269,7 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "ksu-club",
@@ -280,8 +280,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "ksu-list",
@@ -292,8 +292,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "sparkle-club",
@@ -304,8 +304,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "irc-note-notice",
@@ -316,8 +316,8 @@
    "official": true,
    "published_at": "2026-12-28",
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "funq-enbarr",
@@ -338,8 +338,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "easo-terms",
@@ -350,8 +350,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "easo-process",
@@ -362,8 +362,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "rta-support",
@@ -374,8 +374,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "jcf-donation-page",
@@ -386,8 +386,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "rta-cf-2026s",
@@ -398,8 +398,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "rta-cf-2026sp",
@@ -410,8 +410,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T13:45:00+09:00",
-   "last_attempt_at": "2027-01-01T14:11:17+09:00",
-   "last_success_at": "2027-01-01T14:11:17+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "team-ukyo-member-page",
@@ -422,8 +422,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T15:05:00+09:00",
-   "last_attempt_at": "2027-01-01T15:05:00+09:00",
-   "last_success_at": "2027-01-01T15:05:00+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "igname-note-page",
@@ -434,8 +434,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T15:20:00+09:00",
-   "last_attempt_at": "2027-01-01T15:20:00+09:00",
-   "last_success_at": "2027-01-01T15:20:00+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "aisan-racing-page",
@@ -446,8 +446,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T15:24:00+09:00",
-   "last_attempt_at": "2027-01-01T15:24:00+09:00",
-   "last_success_at": "2027-01-01T15:24:00+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "mammoth-newsletter-page",
@@ -458,8 +458,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T15:45:00+09:00",
-   "last_attempt_at": "2027-01-01T15:45:00+09:00",
-   "last_success_at": "2027-01-01T15:45:00+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "vcfukuoka-microsponsor-news",
@@ -470,8 +470,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T15:45:00+09:00",
-   "last_attempt_at": "2027-01-01T15:45:00+09:00",
-   "last_success_at": "2027-01-01T15:45:00+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "irc-fanclub-2026-note",
@@ -482,8 +482,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T15:45:00+09:00",
-   "last_attempt_at": "2027-01-01T15:45:00+09:00",
-   "last_success_at": "2027-01-01T15:45:00+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "irc-site-top",
@@ -494,8 +494,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T15:45:00+09:00",
-   "last_attempt_at": "2027-01-01T15:45:00+09:00",
-   "last_success_at": "2027-01-01T15:45:00+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "avenir-x",
@@ -506,7 +506,7 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T15:45:00+09:00",
-   "last_attempt_at": "2027-01-01T15:45:00+09:00",
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
    "last_success_at": "2027-01-01T15:45:00+09:00"
   },
   {
@@ -518,8 +518,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T15:45:00+09:00",
-   "last_attempt_at": "2027-01-01T15:45:00+09:00",
-   "last_success_at": "2027-01-01T15:45:00+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "enbarr-support-page",
@@ -530,8 +530,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T15:55:00+09:00",
-   "last_attempt_at": "2027-01-01T15:55:00+09:00",
-   "last_success_at": "2027-01-01T15:55:00+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   },
   {
    "id": "enbarr-instagram",
@@ -542,7 +542,7 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T15:55:00+09:00",
-   "last_attempt_at": "2027-01-01T15:55:00+09:00",
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
    "last_success_at": "2027-01-01T15:55:00+09:00"
   },
   {
@@ -554,8 +554,8 @@
    "official": true,
    "published_at": null,
    "fetched_at": "2027-01-01T14:31:00+09:00",
-   "last_attempt_at": "2027-01-01T14:31:00+09:00",
-   "last_success_at": "2027-01-01T14:31:00+09:00"
+   "last_attempt_at": "2027-01-02T11:44:02+09:00",
+   "last_success_at": "2027-01-02T11:44:02+09:00"
   }
  ]
 }

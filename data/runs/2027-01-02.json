@@ -1,0 +1,426 @@
+{
+ "run_id": "2027-01-02-114402",
+ "date_jst": "2027-01-02",
+ "started_at": "2027-01-02T11:44:02+09:00",
+ "finished_at": "2027-01-02T11:46:53+09:00",
+ "mode": "basic",
+ "scope": "all",
+ "dry_run": false,
+ "forced_reason": null,
+ "attempted_team_count": 21,
+ "success_count": 15,
+ "partial_count": 3,
+ "failed_count": 2,
+ "not_configured_count": 1,
+ "changed_pages": [
+  "enshare-hassaku",
+  "rta-cf-2027"
+ ],
+ "review_open": 2,
+ "sns_coverage": "未取得。無料の基本モードはSNSとウェブ全体の検索を調べない。",
+ "owners": {
+  "victoire-hiroshima": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "victoire-supporter-page",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "utsunomiya-blitzen": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "blitzen-fanclub-page",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "kinan-racing": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "kinan-top",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "shimano-racing": {
+   "result": "failed",
+   "sources": [
+    {
+     "evidence_id": "shimano-top",
+     "state": "failed",
+     "http": 403,
+     "error": "HTTP 403"
+    }
+   ]
+  },
+  "gunma-mammoth": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "mammoth-page",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    },
+    {
+     "evidence_id": "mammoth-newsletter-page",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "yowamushi-pedal": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "yowapeda-top",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "vc-fukuoka": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "vcfukuoka-fanclub-page",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    },
+    {
+     "evidence_id": "vcfukuoka-form",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    },
+    {
+     "evidence_id": "vcfukuoka-microsponsor-news",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "team-cyclers": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "cyclers-top",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "enshare": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "enshare-sc",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    },
+    {
+     "evidence_id": "enshare-hassaku",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "cielbleu-kagoshima": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "cielbleu-aoto-page",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    },
+    {
+     "evidence_id": "cielbleu-sponsor-page",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "inagi-fiets": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "inagi-top",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "levante-fuji": {
+   "result": "partial",
+   "sources": [
+    {
+     "evidence_id": "levante-sc",
+     "state": "partial",
+     "http": 200,
+     "error": "本文がほぼ空(画像だけ、またはスクリプトで描画)"
+    },
+    {
+     "evidence_id": "levante-sponsor-page",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "avenir-yamanashi": {
+   "result": "partial",
+   "sources": [
+    {
+     "evidence_id": "avenir-top",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    },
+    {
+     "evidence_id": "avenir-x",
+     "state": "blocked",
+     "http": null,
+     "error": "robots.txtで許可されていない"
+    }
+   ]
+  },
+  "velolien-ehime": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "velolien-shop",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    },
+    {
+     "evidence_id": "velolien-shop-top",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    },
+    {
+     "evidence_id": "velolien-news921",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    },
+    {
+     "evidence_id": "velolien-top",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "igname": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "igname-teams",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    },
+    {
+     "evidence_id": "igname-note-page",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "next-test-set": {
+   "result": "failed",
+   "sources": [
+    {
+     "evidence_id": "nts-top",
+     "state": "partial",
+     "http": 200,
+     "error": "本文がほぼ空(画像だけ、またはスクリプトで描画)"
+    }
+   ]
+  },
+  "kyoto-sangyo-univ": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "ksu-club",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    },
+    {
+     "evidence_id": "ksu-list",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "hpcjc": {
+   "result": "not_configured",
+   "sources": []
+  },
+  "sparkle-oita": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "sparkle-club",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "irc-cycling": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "irc-note-notice",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    },
+    {
+     "evidence_id": "irc-fanclub-2026-note",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    },
+    {
+     "evidence_id": "irc-site-top",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "enbarr-tokyo": {
+   "result": "partial",
+   "sources": [
+    {
+     "evidence_id": "enbarr-support-page",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    },
+    {
+     "evidence_id": "enbarr-instagram",
+     "state": "blocked",
+     "http": null,
+     "error": "robots.txtで許可されていない"
+    }
+   ]
+  },
+  "team-ukyo-member": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "team-ukyo-member-page",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "aisan-supporters": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "aisan-racing-page",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "rta-cf-2027-spring": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "rta-cf-2027",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "easo": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "easo-terms",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    },
+    {
+     "evidence_id": "easo-process",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    },
+    {
+     "evidence_id": "rta-support",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "jcf-donation": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "jcf-donation-page",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "rta-cf-2026-summer": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "rta-cf-2026s",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  },
+  "rta-cf-2026-spring": {
+   "result": "ok",
+   "sources": [
+    {
+     "evidence_id": "rta-cf-2026sp",
+     "state": "ok",
+     "http": 200,
+     "error": null
+    }
+   ]
+  }
+ }
+}
